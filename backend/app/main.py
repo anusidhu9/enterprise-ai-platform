@@ -8,18 +8,31 @@ from __future__ import annotations
 
 import time
 import uuid
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 
-from fastapi import FastAPI, Request
+from fastapi import Depends, FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from app.api.routes import health
+from app.api.deps import require_api_key
+from app.api.routes import assistant, content, extraction, health, history
 from app.core.config import get_settings
 from app.core.exceptions import PlatformError
 from app.core.logging import configure_logging, get_logger
+from app.db.database import init_db
 
 logger = get_logger(__name__)
+
+API_PREFIX = "/api/v1"
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+    init_db()
+    yield
 
 
 def create_app() -> FastAPI:
@@ -27,6 +40,7 @@ def create_app() -> FastAPI:
     configure_logging(settings.log_level)
 
     app = FastAPI(
+        lifespan=lifespan,
         title=settings.app_name,
         version=settings.app_version,
         description=(
@@ -67,6 +81,16 @@ def create_app() -> FastAPI:
             content={"error": {"code": exc.code, "message": exc.message, "details": exc.details}},
         )
 
+    @app.exception_handler(StarletteHTTPException)
+    async def http_error_handler(_: Request, exc: StarletteHTTPException) -> JSONResponse:
+        codes = {401: "unauthorized", 403: "forbidden", 404: "not_found", 405: "method_not_allowed"}
+        return JSONResponse(
+            status_code=exc.status_code,
+            content={"error": {"code": codes.get(exc.status_code, "http_error"),
+                               "message": str(exc.detail), "details": {}}},
+            headers=getattr(exc, "headers", None),
+        )
+
     @app.exception_handler(RequestValidationError)
     async def validation_error_handler(_: Request, exc: RequestValidationError) -> JSONResponse:
         errors = [
@@ -92,7 +116,10 @@ def create_app() -> FastAPI:
             content={"error": {"code": "internal_error", "message": "An unexpected error occurred.", "details": {}}},
         )
 
-    app.include_router(health.router, prefix="/api/v1")
+    app.include_router(health.router, prefix=API_PREFIX)  # public: used by probes
+    protected = [Depends(require_api_key)]
+    for module in (assistant, content, extraction, history):
+        app.include_router(module.router, prefix=API_PREFIX, dependencies=protected)
     return app
 
 
