@@ -1,0 +1,25 @@
+[project]
+name = "enterprise-ai-platform"
+version = "1.0.0"
+description = "Enterprise AI Platform: LLM-powered assistant, content generation, extraction, document intelligence, workflow automation and data analysis."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["backend", "."]
+addopts = "-ra --strict-markers"
+markers = [
+    "integration: tests that exercise the HTTP API end to end",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.coverage.run]
+source = ["backend/app"]
+omit = ["backend/app/llm/anthropic_provider.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
