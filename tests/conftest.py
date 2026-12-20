@@ -25,9 +25,13 @@ def _isolated_env(tmp_path, monkeypatch):
     from app.core.config import get_settings
     from app.db.database import configure_database
 
+    from app.llm.factory import reset_config
+
     get_settings.cache_clear()
+    reset_config()
     configure_database()
     yield
+    reset_config()  # runtime LLM overrides are process-global
     get_settings.cache_clear()
 
 

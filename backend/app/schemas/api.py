@@ -298,3 +298,74 @@ class DatasetUploadResponse(BaseModel):
 
 class InsightsRequest(BaseModel):
     question: str | None = Field(default=None, max_length=1000)
+
+
+# -------------------------------------------------------------- prompts ---
+class PromptTemplateOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    key: str
+    name: str
+    category: str
+    description: str
+    system_prompt: str
+    user_prompt: str
+    parameters: list[dict[str, Any]]
+    task: str
+    version: int
+    is_builtin: bool
+    created_at: datetime
+    updated_at: datetime
+
+
+class PromptCloneRequest(BaseModel):
+    key: str | None = Field(default=None, pattern=r"^[a-z0-9_.-]+$", max_length=100)
+    name: str | None = Field(default=None, min_length=1, max_length=200)
+
+
+class PromptParamsRequest(BaseModel):
+    params: dict[str, Any] = Field(default_factory=dict)
+
+
+class RenderedOut(BaseModel):
+    key: str
+    system: str
+    user: str
+
+
+class PromptTestResponse(BaseModel):
+    rendered: RenderedOut
+    output: str
+    usage: UsageInfo
+
+
+# ---------------------------------------------------------------- usage ---
+class UsageCallOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    created_at: datetime
+    provider: str
+    model: str
+    feature: str
+    operation: str
+    prompt_key: str | None
+    input_tokens: int
+    output_tokens: int
+    tokens_estimated: bool
+    latency_ms: float
+    cost_usd: float
+    success: bool
+    error: str | None
+
+
+# ------------------------------------------------------------- settings ---
+class LLMSettingsUpdate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    provider: Literal["mock", "anthropic"] | None = None
+    model: str | None = Field(default=None, pattern=r"^[A-Za-z0-9._:\-\[\]/]+$", max_length=100)
+    effort: Literal["low", "medium", "high", "xhigh", "max"] | None = None
+    max_tokens: int | None = Field(default=None, ge=256, le=128000)
+    enable_fallbacks: bool | None = None

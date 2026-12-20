@@ -26,6 +26,9 @@ from app.api.routes import (
     extraction,
     health,
     history,
+    prompts,
+    settings as llm_settings,
+    usage,
     workflows,
 )
 from app.core.config import get_settings
@@ -127,7 +130,8 @@ def create_app() -> FastAPI:
 
     app.include_router(health.router, prefix=API_PREFIX)  # public: used by probes
     protected = [Depends(require_api_key)]
-    for module in (assistant, content, datasets, documents, extraction, history, workflows):
+    for module in (assistant, content, datasets, documents, extraction, history, prompts,
+                   llm_settings, usage, workflows):
         app.include_router(module.router, prefix=API_PREFIX, dependencies=protected)
     return app
 

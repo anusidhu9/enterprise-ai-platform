@@ -23,6 +23,7 @@ from app.db.models import LLMUsage
 from app.llm.base import LLMMessage, LLMProvider, LLMRequest, LLMResponse
 from app.llm.factory import build_provider
 from app.llm.schema_utils import strict_schema
+from app.prompts.models import RenderedPrompt
 
 logger = get_logger(__name__)
 T = TypeVar("T", bound=BaseModel)
@@ -108,12 +109,35 @@ class LLMGateway:
 
         template = get_template(self.db, key)
         rendered = render_template(template, params)
+        return self.run_rendered(
+            rendered, template.task, feature=feature, operation=operation, hints=hints,
+            history=history, output_model=output_model, json_schema=json_schema,
+            schema_name=schema_name, system_suffix=system_suffix,
+        )
+
+    def run_rendered(
+        self,
+        rendered: RenderedPrompt,
+        task: str,
+        *,
+        feature: str,
+        operation: str,
+        prompt_key: str | None = None,
+        hints: dict[str, Any] | None = None,
+        history: list[LLMMessage] | None = None,
+        output_model: type[BaseModel] | None = None,
+        json_schema: dict[str, Any] | None = None,
+        schema_name: str | None = None,
+        system_suffix: str = "",
+    ):
+        """Execute an already-rendered prompt (a saved template or an unsaved draft)."""
+        key = prompt_key if prompt_key is not None else rendered.key
         system = rendered.system + (f"\n\n{system_suffix}" if system_suffix else "")
         request = LLMRequest(
             system=system,
             messages=[*(history or []), LLMMessage(role="user", content=rendered.user)],
-            task=template.task,  # type: ignore[arg-type]
-            hints={**params, **(hints or {})},
+            task=task,  # type: ignore[arg-type]
+            hints={**rendered.params, **(hints or {})},
             json_schema=json_schema,
             schema_name=schema_name,
         )
