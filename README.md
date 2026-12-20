@@ -225,10 +225,11 @@ scripts/          make_samples.py, capture_screenshots.py
 
 ```bash
 pip install -r requirements-dev.txt
-pytest                         # everything (forces the mock provider; no network needed)
+pytest                         # everything except live tests (mock provider; no network needed)
 pytest -m integration          # API tests only
 pytest -m frontend             # Streamlit page tests, run against the real backend in-process
 pytest --cov                   # with coverage
+pytest -m live                 # real local model through Ollama: slow (~6 min), opt-in
 ```
 
 Each test gets its own temporary database. The frontend tests drive every page with Streamlit's

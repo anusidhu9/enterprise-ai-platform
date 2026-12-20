@@ -8,10 +8,11 @@ license = { text = "MIT" }
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["backend", "."]
-addopts = "-ra --strict-markers"
+addopts = "-ra --strict-markers -m 'not live'"  # live tests are opt-in: pytest -m live
 markers = [
     "integration: tests that exercise the HTTP API end to end",
     "frontend: Streamlit page tests run against the backend in-process",
+    "live: real local model through Ollama; slow, opt in with `pytest -m live`",
 ]
 filterwarnings = [
     "ignore::DeprecationWarning",
