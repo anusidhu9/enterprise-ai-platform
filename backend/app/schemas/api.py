@@ -277,3 +277,24 @@ class RunOut(RunSummary):
         return cls.model_validate({**RunSummary.model_validate(run).model_dump(),
                                    "input_text": run.input_text, "step_results": results,
                                    "final_output": run.final_output, "usage": usage})
+
+
+# ------------------------------------------------------------- datasets ---
+class DatasetOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    filename: str
+    row_count: int
+    column_count: int
+    columns: list[str]
+    created_at: datetime
+
+
+class DatasetUploadResponse(BaseModel):
+    dataset: DatasetOut
+    column_kinds: dict[str, str]
+
+
+class InsightsRequest(BaseModel):
+    question: str | None = Field(default=None, max_length=1000)

@@ -1,0 +1,721 @@
+order_id,order_date,region,product,channel,units,unit_price,discount,revenue,customer_satisfaction
+10000,2025-01-02,West,Cloud Storage,Direct,6,$300.00,0%,1800.0,4.3
+10001,2025-01-02,North,Analytics Suite,Partner,5,"$1,200.00",0%,6000.0,5.0
+10002,2025-01-02,West,Analytics Suite,Direct,9,"$1,200.00",0%,10800.0,3.9
+10003,2025-01-02,East,Training,Direct,4,$450.00,5%,1710.0,3.6
+10004,2025-01-03,East,Cloud Storage,Online,8,$300.00,0%,2400.0,3.9
+10005,2025-01-05,North,Analytics Suite,Direct,1,"$1,200.00",0%,1200.0,3.7
+10006,2025-01-06,South,Support Plan,Online,4,$650.00,0%,2600.0,
+10007,2025-01-06,North,Analytics Suite,Online,3,"$1,200.00",5%,3420.0,4.1
+10008,2025-01-06,North,Cloud Storage,Partner,9,$300.00,0%,2700.0,4.5
+10009,2025-01-08,West,Cloud Storage,Direct,7,$300.00,0%,2100.0,4.1
+10010,2025-01-08,West,Support Plan,Direct,5,$650.00,0%,3250.0,4.4
+10011,2025-01-08,East,Support Plan,Direct,6,$650.00,0%,3900.0,5.0
+10012,2025-01-08,East,Analytics Suite,Online,4,"$1,200.00",0%,4800.0,3.3
+10013,2025-01-10,North,Support Plan,Direct,3,$650.00,0%,1950.0,3.9
+10014,2025-01-10,South,Support Plan,Direct,3,$650.00,5%,1852.5,4.1
+10015,2025-01-11,North,Training,Partner,5,$450.00,0%,2250.0,4.1
+10016,2025-01-12,West,Cloud Storage,Direct,3,$300.00,0%,900.0,3.7
+10017,2025-01-12,North,Cloud Storage,Direct,5,$300.00,5%,1425.0,3.9
+10018,2025-01-12,North,Support Plan,Direct,2,$650.00,15%,1105.0,3.9
+10019,2025-01-12,North,Cloud Storage,Online,1,$300.00,0%,300.0,4.4
+10020,2025-01-13,East,Training,Direct,4,$450.00,10%,1620.0,3.9
+10021,2025-01-13,East,Cloud Storage,Online,6,$300.00,0%,1800.0,4.0
+10022,2025-01-14,North,Training,Direct,8,$450.00,0%,3600.0,3.7
+10023,2025-01-14,North,Support Plan,Partner,3,$650.00,15%,1657.5,4.5
+10024,2025-01-15,East,Training,Online,5,$450.00,0%,2250.0,3.9
+10025,2025-01-15,East,Analytics Suite,Partner,3,"$1,200.00",10%,3240.0,4.1
+10026,2025-01-16,East,Analytics Suite,Online,2,"$1,200.00",0%,2400.0,4.3
+10027,2025-01-17,East,Training,Direct,6,$450.00,5%,2565.0,4.1
+10028,2025-01-18,East,Support Plan,Online,1,$650.00,0%,650.0,3.2
+10029,2025-01-18,North,Cloud Storage,Online,5,$300.00,0%,1500.0,4.0
+10030,2025-01-19,East,Analytics Suite,Partner,5,"$1,200.00",5%,5700.0,4.6
+10031,2025-01-19,East,Cloud Storage,Online,3,$300.00,0%,900.0,5.0
+10032,2025-01-19,North,Analytics Suite,Direct,5,"$1,200.00",0%,6000.0,4.2
+10033,2025-01-20,South,Analytics Suite,Direct,8,"$1,200.00",5%,9120.0,3.1
+10034,2025-01-21,East,Analytics Suite,Direct,5,"$1,200.00",0%,6000.0,4.4
+10035,2025-01-21,East,Analytics Suite,Direct,3,"$1,200.00",5%,3420.0,3.7
+10036,2025-01-21,North,Training,Direct,1,$450.00,10%,405.0,4.3
+10037,2025-01-21,East,Training,Online,4,$450.00,0%,1800.0,5.0
+10038,2025-01-22,East,Analytics Suite,Online,3,"$1,200.00",0%,3600.0,3.2
+10039,2025-01-22,North,Analytics Suite,Online,2,"$1,200.00",5%,2280.0,
+10040,2025-01-23,North,Analytics Suite,Direct,4,"$1,200.00",0%,4800.0,4.1
+10041,2025-01-23,West,Cloud Storage,Online,6,$300.00,10%,1620.0,4.5
+10042,2025-01-23,North,Analytics Suite,Online,5,"$1,200.00",0%,6000.0,2.9
+10043,2025-01-24,South,Analytics Suite,Partner,3,"$1,200.00",15%,3060.0,3.9
+10044,2025-01-25,North,Support Plan,Partner,8,$650.00,0%,5200.0,3.5
+10045,2025-01-26,North,Cloud Storage,Online,5,$300.00,15%,1275.0,4.2
+10046,2025-01-26,North,Training,Direct,5,$450.00,0%,2250.0,3.3
+10047,2025-01-29,South,Cloud Storage,Partner,2,$300.00,5%,570.0,3.7
+10048,2025-01-29,North,Analytics Suite,Partner,4,"$1,200.00",10%,4320.0,3.6
+10049,2025-01-30,South,Support Plan,Direct,2,$650.00,15%,1105.0,3.8
+10050,2025-01-30,North,Training,Online,3,$450.00,0%,1350.0,4.4
+10051,2025-01-31,North,Cloud Storage,Direct,2,$300.00,0%,600.0,5.0
+10052,2025-02-01,South,Training,Direct,3,$450.00,5%,1282.5,3.8
+10053,2025-02-02,North,Training,Online,1,$450.00,0%,450.0,3.9
+10054,2025-02-02,East,Support Plan,Direct,3,$650.00,5%,1852.5,4.6
+10055,2025-02-02,South,Analytics Suite,Partner,3,"$1,200.00",5%,3420.0,3.8
+10056,2025-02-02,East,Support Plan,Direct,2,$650.00,0%,1300.0,3.5
+10057,2025-02-03,North,Cloud Storage,Online,1,$300.00,0%,300.0,4.8
+10058,2025-02-03,South,Training,Partner,3,$450.00,10%,1215.0,4.7
+10059,2025-02-03,West,Support Plan,Online,5,$650.00,15%,2762.5,
+10060,2025-02-05,East,Support Plan,Online,3,$650.00,15%,1657.5,4.0
+10061,2025-02-05,South,Training,Partner,4,$450.00,5%,1710.0,3.9
+10062,2025-02-05,South,Training,Direct,3,$450.00,0%,1350.0,3.8
+10063,2025-02-05,North,Support Plan,Partner,6,$650.00,0%,3900.0,5.0
+10064,2025-02-05,North,Training,Online,5,$450.00,0%,2250.0,4.1
+10065,2025-02-06,West,Training,Partner,3,$450.00,0%,1350.0,4.7
+10066,2025-02-07,North,Training,Direct,6,$450.00,5%,2565.0,4.7
+10067,2025-02-08,North,Cloud Storage,Online,3,$300.00,0%,900.0,4.1
+10068,2025-02-09,North,Support Plan,Partner,4,$650.00,10%,2340.0,4.3
+10069,2025-02-09,North,Cloud Storage,Online,6,$300.00,10%,1620.0,2.8
+10070,2025-02-09,South,Cloud Storage,Direct,2,$300.00,0%,600.0,3.5
+10071,2025-02-09,North,Analytics Suite,Online,4,"$1,200.00",0%,4800.0,4.1
+10072,2025-02-10,East,Training,Online,4,$450.00,5%,1710.0,5.0
+10073,2025-02-11,North,Training,Online,6,$450.00,0%,2700.0,3.4
+10074,2025-02-11,South,Training,Online,5,$450.00,0%,2250.0,3.7
+10075,2025-02-11,West,Cloud Storage,Online,3,$300.00,0%,900.0,4.6
+10076,2025-02-11,West,Cloud Storage,Partner,1,$300.00,10%,270.0,2.7
+10077,2025-02-11,North,Support Plan,Direct,4,$650.00,5%,2470.0,4.1
+10078,2025-02-12,East,Analytics Suite,Partner,5,"$1,200.00",15%,5100.0,3.2
+10079,2025-02-13,South,Training,Partner,7,$450.00,0%,3150.0,3.8
+10080,2025-02-14,South,Support Plan,Direct,1,$650.00,0%,650.0,4.4
+10081,2025-02-14,North,Cloud Storage,Direct,4,$300.00,5%,1140.0,3.7
+10082,2025-02-15,East,Cloud Storage,Online,6,$300.00,15%,1530.0,4.5
+10083,2025-02-15,South,Analytics Suite,Online,4,"$1,200.00",0%,4800.0,4.9
+10084,2025-02-15,North,Analytics Suite,Online,5,"$1,200.00",0%,6000.0,3.6
+10085,2025-02-15,North,Analytics Suite,Online,6,"$1,200.00",5%,6840.0,3.5
+10086,2025-02-16,West,Cloud Storage,Direct,4,$300.00,10%,1080.0,3.9
+10087,2025-02-16,East,Cloud Storage,Partner,2,$300.00,15%,510.0,3.0
+10088,2025-02-17,West,Analytics Suite,Online,7,"$1,200.00",0%,8400.0,4.0
+10089,2025-02-17,North,Analytics Suite,Online,7,"$1,200.00",5%,7980.0,4.7
+10090,2025-02-17,South,Training,Partner,4,$450.00,5%,1710.0,
+10091,2025-02-17,South,Analytics Suite,Partner,3,"$1,200.00",10%,3240.0,3.2
+10092,2025-02-17,North,Analytics Suite,Direct,7,"$1,200.00",15%,7140.0,3.2
+10093,2025-02-18,North,Cloud Storage,Online,6,$300.00,10%,1620.0,4.7
+10094,2025-02-18,East,Cloud Storage,Partner,3,$300.00,0%,900.0,3.4
+10095,2025-02-18,East,Analytics Suite,Direct,7,"$1,200.00",0%,8400.0,3.7
+10096,2025-02-19,East,Support Plan,Direct,6,$650.00,10%,3510.0,3.7
+10097,2025-02-19,South,Analytics Suite,Direct,5,"$1,200.00",0%,6000.0,3.4
+10098,2025-02-20,East,Support Plan,Online,3,$650.00,0%,1950.0,4.0
+10099,2025-02-20,East,Cloud Storage,Direct,6,$300.00,0%,1800.0,4.1
+10100,2025-02-20,North,Cloud Storage,Partner,3,$300.00,0%,900.0,4.2
+10101,2025-02-21,North,Training,Partner,4,$450.00,5%,1710.0,3.1
+10102,2025-02-23,East,Cloud Storage,Online,2,$300.00,0%,600.0,3.4
+10103,2025-02-23,West,Support Plan,Direct,5,$650.00,0%,3250.0,3.3
+10104,2025-02-23,East,Support Plan,Partner,8,$650.00,0%,5200.0,
+10105,2025-02-24,North,Cloud Storage,Partner,5,$300.00,0%,1500.0,4.4
+10106,2025-02-24,East,Analytics Suite,Online,7,"$1,200.00",15%,7140.0,5.0
+10107,2025-02-25,North,Support Plan,Partner,5,$650.00,10%,2925.0,5.0
+10108,2025-02-25,East,Training,Partner,5,$450.00,0%,2250.0,3.1
+10109,2025-02-25,West,Support Plan,Partner,5,$650.00,15%,2762.5,3.9
+10110,2025-02-26,North,Cloud Storage,Direct,6,$300.00,10%,1620.0,5.0
+10111,2025-02-26,West,Training,Online,6,$450.00,0%,2700.0,
+10112,2025-02-27,East,Cloud Storage,Direct,3,$300.00,0%,900.0,4.2
+10113,2025-02-28,North,Support Plan,Partner,5,$650.00,0%,3250.0,3.2
+10114,2025-02-28,North,Analytics Suite,Direct,7,"$1,200.00",0%,8400.0,4.2
+10115,2025-03-01,East,Training,Online,5,$450.00,0%,2250.0,4.4
+10116,2025-03-01,North,Training,Online,2,$450.00,0%,900.0,3.8
+10117,2025-03-01,South,Training,Partner,4,$450.00,0%,1800.0,3.6
+10118,2025-03-02,South,Training,Partner,4,$450.00,15%,1530.0,3.4
+10119,2025-03-02,North,Analytics Suite,Partner,5,"$1,200.00",0%,6000.0,4.8
+10120,2025-03-02,North,Cloud Storage,Direct,3,$300.00,0%,900.0,3.7
+10121,2025-03-03,East,Training,Direct,5,$450.00,0%,2250.0,4.4
+10122,2025-03-03,North,Training,Online,7,$450.00,5%,2992.5,4.0
+10123,2025-03-04,North,Support Plan,Partner,8,$650.00,0%,5200.0,3.8
+10124,2025-03-05,South,Cloud Storage,Direct,2,$300.00,0%,600.0,3.6
+10125,2025-03-06,North,Cloud Storage,Online,5,$300.00,5%,1425.0,5.0
+10126,2025-03-06,East,Cloud Storage,Partner,4,$300.00,0%,1200.0,4.6
+10127,2025-03-07,North,Training,Partner,8,$450.00,5%,3420.0,4.0
+10128,2025-03-07,North,Cloud Storage,Direct,3,$300.00,0%,900.0,3.4
+10129,2025-03-07,East,Training,Online,4,$450.00,0%,1800.0,3.9
+10130,2025-03-08,North,Analytics Suite,Partner,6,"$1,200.00",0%,7200.0,4.3
+10131,2025-03-09,North,Analytics Suite,Online,3,"$1,200.00",0%,3600.0,3.5
+10132,2025-03-09,North,Training,Online,3,$450.00,15%,1147.5,3.6
+10133,2025-03-09,East,Support Plan,Direct,5,$650.00,0%,3250.0,4.2
+10134,2025-03-09,North,Cloud Storage,Direct,2,$300.00,15%,510.0,2.8
+10135,2025-03-09,West,Support Plan,Partner,4,$650.00,0%,2600.0,4.3
+10136,2025-03-10,South,Analytics Suite,Partner,4,"$1,200.00",0%,4800.0,3.8
+10137,2025-03-10,East,Analytics Suite,Direct,4,"$1,200.00",0%,4800.0,2.8
+10138,2025-03-11,West,Analytics Suite,Partner,3,"$1,200.00",10%,3240.0,4.5
+10139,2025-03-11,South,Cloud Storage,Direct,5,$300.00,15%,1275.0,4.3
+10140,2025-03-11,West,Cloud Storage,Partner,5,$300.00,5%,1425.0,3.5
+10141,2025-03-12,West,Training,Direct,1,$450.00,10%,405.0,4.3
+10142,2025-03-12,East,Analytics Suite,Partner,2,"$1,200.00",15%,2040.0,3.7
+10143,2025-03-12,North,Analytics Suite,Online,10,"$1,200.00",0%,12000.0,3.7
+10144,2025-03-12,South,Support Plan,Partner,4,$650.00,0%,2600.0,4.7
+10145,2025-03-14,North,Cloud Storage,Online,1,$300.00,15%,255.0,4.6
+10146,2025-03-14,North,Training,Partner,5,$450.00,5%,2137.5,3.9
+10147,2025-03-14,North,Analytics Suite,Direct,7,"$1,200.00",15%,7140.0,3.5
+10148,2025-03-14,East,Training,Direct,8,$450.00,0%,3600.0,3.4
+10149,2025-03-15,West,Analytics Suite,Online,2,"$1,200.00",10%,2160.0,4.2
+10150,2025-03-15,South,Support Plan,Online,8,$650.00,0%,5200.0,5.0
+10151,2025-03-16,North,Analytics Suite,Online,4,"$1,200.00",5%,4560.0,4.2
+10152,2025-03-17,North,Training,Online,4,$450.00,15%,1530.0,4.5
+10153,2025-03-18,North,Cloud Storage,Partner,4,$300.00,10%,1080.0,4.7
+10154,2025-03-19,North,Training,Partner,6,$450.00,10%,2430.0,4.3
+10155,2025-03-19,South,Analytics Suite,Partner,4,"$1,200.00",5%,4560.0,4.7
+10156,2025-03-19,East,Training,Partner,6,$450.00,0%,2700.0,4.3
+10157,2025-03-20,North,Analytics Suite,Partner,5,"$1,200.00",10%,5400.0,4.5
+10158,2025-03-20,West,Cloud Storage,Partner,5,$300.00,10%,1350.0,4.1
+10159,2025-03-20,North,Support Plan,Online,7,$650.00,0%,4550.0,4.0
+10160,2025-03-20,West,Support Plan,Direct,4,$650.00,0%,2600.0,4.3
+10161,2025-03-20,North,Support Plan,Online,4,$650.00,5%,2470.0,4.1
+10162,2025-03-21,East,Cloud Storage,Partner,11,$300.00,10%,2970.0,4.4
+10163,2025-03-21,East,Training,Direct,4,$450.00,0%,1800.0,3.2
+10164,2025-03-24,East,Training,Direct,4,$450.00,5%,1710.0,3.7
+10165,2025-03-24,South,Cloud Storage,Direct,4,$300.00,5%,1140.0,3.7
+10166,2025-03-24,North,Training,Online,5,$450.00,0%,2250.0,4.5
+10167,2025-03-24,East,Training,Partner,2,$450.00,5%,855.0,4.2
+10168,2025-03-26,North,Analytics Suite,Partner,2,"$1,200.00",5%,2280.0,3.6
+10169,2025-03-26,North,Support Plan,Direct,4,$650.00,10%,2340.0,3.6
+10170,2025-03-27,North,Training,Online,1,$450.00,0%,450.0,4.2
+10171,2025-03-28,North,Training,Direct,5,$450.00,10%,2025.0,4.8
+10172,2025-03-28,North,Training,Direct,6,$450.00,0%,2700.0,2.7
+10173,2025-03-29,West,Training,Direct,5,$450.00,5%,2137.5,4.3
+10174,2025-03-29,East,Training,Partner,7,$450.00,5%,2992.5,
+10175,2025-03-31,North,Support Plan,Direct,3,$650.00,10%,1755.0,3.7
+10176,2025-03-31,South,Support Plan,Online,4,$650.00,5%,2470.0,3.3
+10177,2025-03-31,North,Cloud Storage,Partner,6,$300.00,5%,1710.0,
+10178,2025-04-01,South,Analytics Suite,Partner,7,"$1,200.00",0%,8400.0,3.9
+10179,2025-04-01,East,Cloud Storage,Partner,5,$300.00,0%,1500.0,3.6
+10180,2025-04-01,North,Support Plan,Online,9,$650.00,0%,5850.0,4.2
+10181,2025-04-01,South,Training,Partner,7,$450.00,5%,2992.5,3.8
+10182,2025-04-01,South,Training,Online,8,$450.00,0%,3600.0,3.8
+10183,2025-04-01,North,Training,Online,5,$450.00,0%,2250.0,4.6
+10184,2025-04-02,North,Analytics Suite,Partner,3,"$1,200.00",15%,3060.0,3.9
+10185,2025-04-03,North,Support Plan,Partner,6,$650.00,15%,3315.0,4.1
+10186,2025-04-03,North,Analytics Suite,Direct,7,"$1,200.00",15%,7140.0,3.6
+10187,2025-04-03,South,Training,Direct,40,$450.00,15%,15300.0,3.9
+10188,2025-04-03,North,Analytics Suite,Online,12,"$1,200.00",0%,14400.0,4.3
+10189,2025-04-04,North,Training,Partner,3,$450.00,0%,1350.0,2.9
+10190,2025-04-04,North,Training,Online,5,$450.00,15%,1912.5,4.7
+10191,2025-04-05,East,Support Plan,Direct,80,$650.00,10%,46800.0,3.7
+10192,2025-04-05,West,Cloud Storage,Online,3,$300.00,0%,900.0,3.8
+10193,2025-04-07,North,Analytics Suite,Partner,6,"$1,200.00",10%,6480.0,3.9
+10194,2025-04-08,North,Support Plan,Online,2,$650.00,10%,1170.0,5.0
+10195,2025-04-08,North,Training,Partner,6,$450.00,0%,2700.0,4.3
+10196,2025-04-08,East,Training,Online,5,$450.00,5%,2137.5,4.9
+10197,2025-04-09,East,Cloud Storage,Direct,4,$300.00,5%,1140.0,
+10198,2025-04-10,North,Cloud Storage,Direct,8,$300.00,5%,2280.0,4.1
+10199,2025-04-12,North,Analytics Suite,Partner,1,"$1,200.00",15%,1020.0,3.0
+10200,2025-04-13,North,Training,Online,6,$450.00,0%,2700.0,4.7
+10201,2025-04-13,East,Cloud Storage,Direct,1,$300.00,0%,300.0,4.2
+10202,2025-04-13,South,Support Plan,Partner,8,$650.00,15%,4420.0,3.3
+10203,2025-04-15,West,Support Plan,Online,4,$650.00,0%,2600.0,4.6
+10204,2025-04-16,West,Cloud Storage,Partner,9,$300.00,0%,2700.0,5.0
+10205,2025-04-19,South,Cloud Storage,Direct,6,$300.00,15%,1530.0,4.1
+10206,2025-04-19,West,Analytics Suite,Partner,4,"$1,200.00",15%,4080.0,3.9
+10207,2025-04-19,East,Training,Direct,4,$450.00,10%,1620.0,3.5
+10208,2025-04-20,West,Training,Partner,9,$450.00,5%,3847.5,4.2
+10209,2025-04-20,East,Training,Direct,5,$450.00,0%,2250.0,
+10210,2025-04-20,South,Cloud Storage,Direct,7,$300.00,0%,2100.0,3.3
+10211,2025-04-20,North,Analytics Suite,Direct,6,"$1,200.00",15%,6120.0,4.3
+10212,2025-04-20,South,Cloud Storage,Direct,9,$300.00,0%,2700.0,5.0
+10213,2025-04-21,East,Training,Online,6,$450.00,10%,2430.0,3.2
+10214,2025-04-21,West,Cloud Storage,Online,4,$300.00,15%,1020.0,4.1
+10215,2025-04-22,North,Cloud Storage,Direct,9,$300.00,0%,2700.0,
+10216,2025-04-22,West,Training,Partner,2,$450.00,10%,810.0,4.1
+10217,2025-04-22,North,Training,Online,6,$450.00,15%,2295.0,4.4
+10218,2025-04-22,South,Analytics Suite,Direct,9,"$1,200.00",15%,9180.0,4.4
+10219,2025-04-22,North,Support Plan,Direct,10,$650.00,0%,6500.0,3.8
+10220,2025-04-23,West,Cloud Storage,Online,3,$300.00,0%,900.0,4.7
+10221,2025-04-23,North,Training,Online,8,$450.00,5%,3420.0,3.9
+10222,2025-04-24,North,Support Plan,Partner,5,$650.00,10%,2925.0,4.1
+10223,2025-04-24,North,Support Plan,Online,6,$650.00,0%,3900.0,4.7
+10224,2025-04-24,North,Training,Direct,2,$450.00,10%,810.0,3.9
+10225,2025-04-24,East,Support Plan,Online,2,$650.00,5%,1235.0,4.4
+10226,2025-04-24,North,Cloud Storage,Direct,6,$300.00,10%,1620.0,4.6
+10227,2025-04-25,North,Support Plan,Partner,5,$650.00,5%,3087.5,3.4
+10228,2025-04-25,North,Training,Partner,9,$450.00,10%,3645.0,4.2
+10229,2025-04-25,East,Cloud Storage,Online,4,$300.00,0%,1200.0,4.3
+10230,2025-04-27,North,Support Plan,Online,5,$650.00,10%,2925.0,4.2
+10231,2025-04-28,East,Support Plan,Online,11,$650.00,0%,7150.0,4.7
+10232,2025-04-28,East,Analytics Suite,Partner,6,"$1,200.00",15%,6120.0,4.5
+10233,2025-04-28,North,Analytics Suite,Partner,4,"$1,200.00",0%,4800.0,3.2
+10234,2025-04-30,North,Analytics Suite,Online,1,"$1,200.00",0%,1200.0,3.9
+10235,2025-05-01,North,Cloud Storage,Direct,2,$300.00,0%,600.0,4.3
+10236,2025-05-02,South,Analytics Suite,Partner,8,"$1,200.00",15%,8160.0,3.7
+10237,2025-05-02,North,Training,Direct,7,$450.00,10%,2835.0,4.3
+10238,2025-05-04,North,Training,Direct,2,$450.00,0%,900.0,3.3
+10239,2025-05-04,West,Analytics Suite,Direct,7,"$1,200.00",0%,8400.0,3.2
+10240,2025-05-05,East,Analytics Suite,Direct,5,"$1,200.00",0%,6000.0,3.5
+10241,2025-05-05,North,Cloud Storage,Partner,9,$300.00,5%,2565.0,4.8
+10242,2025-05-05,South,Support Plan,Online,6,$650.00,0%,3900.0,3.7
+10243,2025-05-05,North,Training,Partner,9,$450.00,5%,3847.5,
+10244,2025-05-05,North,Cloud Storage,Partner,4,$300.00,10%,1080.0,3.7
+10245,2025-05-06,North,Analytics Suite,Online,5,"$1,200.00",0%,6000.0,4.0
+10246,2025-05-06,North,Cloud Storage,Direct,3,$300.00,0%,900.0,3.5
+10247,2025-05-07,West,Support Plan,Partner,5,$650.00,15%,2762.5,4.1
+10248,2025-05-07,North,Training,Online,3,$450.00,15%,1147.5,4.5
+10249,2025-05-10,North,Cloud Storage,Direct,6,$300.00,10%,1620.0,4.4
+10250,2025-05-11,North,Cloud Storage,Partner,10,$300.00,10%,2700.0,3.6
+10251,2025-05-12,South,Support Plan,Partner,3,$650.00,10%,1755.0,3.7
+10252,2025-05-13,South,Cloud Storage,Partner,2,$300.00,5%,570.0,3.8
+10253,2025-05-13,North,Cloud Storage,Online,8,$300.00,0%,2400.0,5.0
+10254,2025-05-13,West,Cloud Storage,Online,5,$300.00,0%,1500.0,
+10255,2025-05-15,North,Support Plan,Partner,1,$650.00,15%,552.5,4.3
+10256,2025-05-16,North,Training,Direct,6,$450.00,0%,2700.0,3.8
+10257,2025-05-16,North,Analytics Suite,Partner,5,"$1,200.00",0%,6000.0,4.1
+10258,2025-05-16,North,Training,Partner,10,$450.00,0%,4500.0,3.7
+10259,2025-05-17,North,Cloud Storage,Partner,7,$300.00,0%,2100.0,4.5
+10260,2025-05-17,South,Support Plan,Partner,5,$650.00,15%,2762.5,3.4
+10261,2025-05-18,South,Analytics Suite,Direct,6,"$1,200.00",10%,6480.0,4.0
+10262,2025-05-18,South,Support Plan,Direct,5,$650.00,0%,3250.0,3.8
+10263,2025-05-18,West,Cloud Storage,Online,5,$300.00,0%,1500.0,3.4
+10264,2025-05-18,North,Analytics Suite,Online,6,"$1,200.00",5%,6840.0,3.3
+10265,2025-05-18,West,Cloud Storage,Online,9,$300.00,15%,2295.0,4.2
+10266,2025-05-18,North,Cloud Storage,Online,1,$300.00,15%,255.0,
+10267,2025-05-19,South,Support Plan,Online,8,$650.00,0%,5200.0,
+10268,2025-05-19,North,Cloud Storage,Direct,5,$300.00,5%,1425.0,5.0
+10269,2025-05-19,North,Support Plan,Partner,4,$650.00,15%,2210.0,4.2
+10270,2025-05-19,North,Support Plan,Partner,3,$650.00,0%,1950.0,
+10271,2025-05-19,North,Training,Partner,6,$450.00,5%,2565.0,3.8
+10272,2025-05-20,North,Cloud Storage,Direct,7,$300.00,5%,1995.0,3.9
+10273,2025-05-20,North,Analytics Suite,Partner,8,"$1,200.00",15%,8160.0,4.5
+10274,2025-05-21,West,Cloud Storage,Direct,3,$300.00,0%,900.0,3.7
+10275,2025-05-22,South,Cloud Storage,Online,7,$300.00,0%,2100.0,4.3
+10276,2025-05-22,East,Training,Online,7,$450.00,5%,2992.5,4.3
+10277,2025-05-22,North,Analytics Suite,Partner,4,"$1,200.00",0%,4800.0,3.3
+10278,2025-05-23,North,Support Plan,Direct,7,$650.00,15%,3867.5,4.4
+10279,2025-05-24,North,Analytics Suite,Direct,6,"$1,200.00",10%,6480.0,4.5
+10280,2025-05-24,North,Support Plan,Direct,7,$650.00,0%,4550.0,4.5
+10281,2025-05-25,North,Training,Direct,4,$450.00,0%,1800.0,4.8
+10282,2025-05-25,North,Training,Direct,6,$450.00,15%,2295.0,4.5
+10283,2025-05-26,East,Analytics Suite,Online,7,"$1,200.00",0%,8400.0,4.2
+10284,2025-05-27,South,Support Plan,Online,6,$650.00,0%,3900.0,4.1
+10285,2025-05-27,South,Cloud Storage,Direct,6,$300.00,15%,1530.0,4.0
+10286,2025-05-28,North,Analytics Suite,Partner,2,"$1,200.00",15%,2040.0,4.8
+10287,2025-05-29,North,Support Plan,Partner,4,$650.00,0%,2600.0,4.3
+10288,2025-05-30,North,Training,Direct,7,$450.00,0%,3150.0,4.1
+10289,2025-05-31,East,Analytics Suite,Partner,7,"$1,200.00",15%,7140.0,3.5
+10290,2025-05-31,South,Cloud Storage,Online,7,$300.00,0%,2100.0,3.4
+10291,2025-05-31,North,Analytics Suite,Partner,13,"$1,200.00",5%,14820.0,4.0
+10292,2025-05-31,West,Analytics Suite,Direct,6,"$1,200.00",0%,7200.0,4.1
+10293,2025-06-01,West,Training,Direct,8,$450.00,0%,3600.0,4.7
+10294,2025-06-02,East,Analytics Suite,Direct,3,"$1,200.00",10%,3240.0,4.3
+10295,2025-06-03,West,Analytics Suite,Direct,1,"$1,200.00",10%,1080.0,4.1
+10296,2025-06-05,North,Training,Partner,8,$450.00,5%,3420.0,3.9
+10297,2025-06-05,North,Training,Direct,6,$450.00,15%,2295.0,4.0
+10298,2025-06-06,East,Support Plan,Partner,6,$650.00,15%,3315.0,4.0
+10299,2025-06-06,North,Analytics Suite,Online,6,"$1,200.00",0%,7200.0,5.0
+10300,2025-06-08,North,Analytics Suite,Direct,6,"$1,200.00",5%,6840.0,4.3
+10301,2025-06-08,North,Cloud Storage,Partner,4,$300.00,5%,1140.0,4.0
+10302,2025-06-08,North,Training,Partner,10,$450.00,0%,4500.0,5.0
+10303,2025-06-08,West,Cloud Storage,Online,4,$300.00,15%,1020.0,3.5
+10304,2025-06-08,North,Cloud Storage,Online,6,$300.00,0%,1800.0,3.9
+10305,2025-06-08,South,Training,Online,2,$450.00,15%,765.0,4.4
+10306,2025-06-09,North,Cloud Storage,Online,5,$300.00,5%,1425.0,4.6
+10307,2025-06-10,North,Analytics Suite,Direct,8,"$1,200.00",0%,9600.0,3.6
+10308,2025-06-10,North,Analytics Suite,Online,10,"$1,200.00",0%,12000.0,4.1
+10309,2025-06-11,South,Support Plan,Partner,5,$650.00,15%,2762.5,2.8
+10310,2025-06-12,North,Training,Partner,3,$450.00,0%,1350.0,5.0
+10311,2025-06-12,North,Cloud Storage,Direct,8,$300.00,0%,2400.0,3.1
+10312,2025-06-12,North,Support Plan,Online,8,$650.00,0%,5200.0,3.9
+10313,2025-06-12,East,Support Plan,Direct,10,$650.00,5%,6175.0,4.2
+10314,2025-06-12,North,Analytics Suite,Partner,6,"$1,200.00",15%,6120.0,3.4
+10315,2025-06-12,North,Training,Partner,5,$450.00,0%,2250.0,4.7
+10316,2025-06-13,South,Support Plan,Partner,6,$650.00,0%,3900.0,5.0
+10317,2025-06-13,West,Cloud Storage,Partner,8,$300.00,0%,2400.0,3.8
+10318,2025-06-14,North,Training,Online,4,$450.00,0%,1800.0,2.6
+10319,2025-06-15,North,Analytics Suite,Online,5,"$1,200.00",0%,6000.0,4.8
+10320,2025-06-15,North,Training,Partner,4,$450.00,15%,1530.0,4.4
+10321,2025-06-15,West,Training,Partner,5,$450.00,0%,2250.0,4.6
+10322,2025-06-16,North,Analytics Suite,Online,3,"$1,200.00",0%,3600.0,3.6
+10323,2025-06-16,North,Training,Online,6,$450.00,0%,2700.0,5.0
+10324,2025-06-16,South,Cloud Storage,Online,7,$300.00,5%,1995.0,
+10325,2025-06-16,North,Cloud Storage,Online,7,$300.00,0%,2100.0,4.5
+10326,2025-06-16,West,Support Plan,Online,10,$650.00,0%,6500.0,4.6
+10327,2025-06-20,South,Cloud Storage,Online,3,$300.00,0%,900.0,4.9
+10328,2025-06-20,South,Cloud Storage,Partner,7,$300.00,0%,2100.0,3.5
+10329,2025-06-20,North,Cloud Storage,Online,5,$300.00,0%,1500.0,4.3
+10330,2025-06-20,North,Support Plan,Online,7,$650.00,0%,4550.0,2.9
+10331,2025-06-20,North,Training,Direct,9,$450.00,10%,3645.0,5.0
+10332,2025-06-20,South,Support Plan,Partner,5,$650.00,0%,3250.0,
+10333,2025-06-20,North,Support Plan,Direct,4,$650.00,0%,2600.0,3.9
+10334,2025-06-21,South,Analytics Suite,Partner,8,"$1,200.00",15%,8160.0,
+10335,2025-06-22,North,Support Plan,Direct,5,$650.00,0%,3250.0,2.9
+10336,2025-06-22,East,Cloud Storage,Direct,2,$300.00,0%,600.0,4.8
+10337,2025-06-23,North,Support Plan,Partner,9,$650.00,5%,5557.5,4.6
+10338,2025-06-24,South,Training,Direct,2,$450.00,10%,810.0,4.2
+10339,2025-06-24,North,Support Plan,Partner,3,$650.00,5%,1852.5,4.8
+10340,2025-06-24,West,Analytics Suite,Online,4,"$1,200.00",0%,4800.0,3.5
+10341,2025-06-26,North,Training,Online,1,$450.00,5%,427.5,4.8
+10342,2025-06-26,South,Support Plan,Partner,8,$650.00,0%,5200.0,4.9
+10343,2025-06-27,East,Training,Direct,8,$450.00,15%,3060.0,4.1
+10344,2025-06-27,North,Analytics Suite,Partner,7,"$1,200.00",10%,7560.0,4.6
+10345,2025-06-28,North,Analytics Suite,Online,4,"$1,200.00",0%,4800.0,3.4
+10346,2025-06-29,South,Support Plan,Online,5,$650.00,5%,3087.5,4.3
+10347,2025-07-01,West,Analytics Suite,Direct,7,"$1,200.00",0%,8400.0,4.2
+10348,2025-07-01,East,Analytics Suite,Online,4,"$1,200.00",10%,4320.0,3.7
+10349,2025-07-01,East,Training,Partner,6,$450.00,5%,2565.0,4.2
+10350,2025-07-02,South,Support Plan,Partner,4,$650.00,0%,2600.0,4.6
+10351,2025-07-03,North,Cloud Storage,Direct,4,$300.00,5%,1140.0,4.1
+10352,2025-07-03,East,Support Plan,Partner,4,$650.00,5%,2470.0,4.4
+10353,2025-07-04,South,Analytics Suite,Direct,7,"$1,200.00",0%,8400.0,4.7
+10354,2025-07-05,South,Training,Direct,5,$450.00,15%,1912.5,3.7
+10355,2025-07-05,North,Support Plan,Partner,3,$650.00,0%,1950.0,3.5
+10356,2025-07-06,North,Cloud Storage,Online,3,$300.00,0%,900.0,4.1
+10357,2025-07-07,South,Analytics Suite,Direct,2,"$1,200.00",0%,2400.0,3.1
+10358,2025-07-07,North,Support Plan,Online,4,$650.00,0%,2600.0,3.5
+10359,2025-07-07,North,Cloud Storage,Partner,6,$300.00,5%,1710.0,3.5
+10360,2025-07-07,East,Support Plan,Direct,8,$650.00,0%,5200.0,4.7
+10361,2025-07-08,North,Support Plan,Online,4,$650.00,5%,2470.0,4.3
+10362,2025-07-09,South,Training,Direct,4,$450.00,0%,1800.0,
+10363,2025-07-09,North,Analytics Suite,Direct,9,"$1,200.00",0%,10800.0,5.0
+10364,2025-07-09,North,Support Plan,Online,3,$650.00,5%,1852.5,4.5
+10365,2025-07-10,East,Analytics Suite,Partner,5,"$1,200.00",0%,6000.0,5.0
+10366,2025-07-11,North,Cloud Storage,Partner,5,$300.00,15%,1275.0,3.6
+10367,2025-07-11,West,Training,Online,6,$450.00,5%,2565.0,4.0
+10368,2025-07-11,North,Analytics Suite,Direct,6,"$1,200.00",10%,6480.0,4.3
+10369,2025-07-13,West,Cloud Storage,Partner,1,$300.00,10%,270.0,4.8
+10370,2025-07-14,North,Training,Direct,3,$450.00,10%,1215.0,3.9
+10371,2025-07-14,West,Training,Online,6,$450.00,0%,2700.0,4.1
+10372,2025-07-14,North,Analytics Suite,Partner,4,"$1,200.00",0%,4800.0,5.0
+10373,2025-07-15,North,Training,Direct,5,$450.00,5%,2137.5,4.9
+10374,2025-07-15,East,Analytics Suite,Direct,7,"$1,200.00",0%,8400.0,5.0
+10375,2025-07-16,North,Cloud Storage,Partner,7,$300.00,0%,2100.0,4.4
+10376,2025-07-16,West,Cloud Storage,Online,10,$300.00,15%,2550.0,4.3
+10377,2025-07-17,North,Analytics Suite,Direct,6,"$1,200.00",0%,7200.0,3.5
+10378,2025-07-17,West,Cloud Storage,Direct,7,$300.00,5%,1995.0,3.4
+10379,2025-07-17,North,Training,Direct,5,$450.00,0%,2250.0,3.7
+10380,2025-07-19,North,Training,Online,3,$450.00,0%,1350.0,
+10381,2025-07-19,North,Training,Online,5,$450.00,0%,2250.0,4.6
+10382,2025-07-20,East,Analytics Suite,Partner,4,"$1,200.00",10%,4320.0,3.7
+10383,2025-07-21,North,Support Plan,Partner,7,$650.00,0%,4550.0,3.8
+10384,2025-07-22,North,Analytics Suite,Online,6,"$1,200.00",5%,6840.0,
+10385,2025-07-23,North,Cloud Storage,Online,5,$300.00,5%,1425.0,3.9
+10386,2025-07-24,North,Analytics Suite,Partner,5,"$1,200.00",0%,6000.0,4.4
+10387,2025-07-25,North,Cloud Storage,Direct,3,$300.00,0%,900.0,4.0
+10388,2025-07-25,West,Support Plan,Partner,6,$650.00,0%,3900.0,3.6
+10389,2025-07-26,East,Analytics Suite,Online,8,"$1,200.00",0%,9600.0,4.1
+10390,2025-07-27,West,Training,Direct,4,$450.00,5%,1710.0,3.6
+10391,2025-07-27,North,Support Plan,Online,4,$650.00,0%,2600.0,4.0
+10392,2025-07-27,East,Analytics Suite,Direct,6,"$1,200.00",10%,6480.0,4.2
+10393,2025-07-27,North,Training,Direct,5,$450.00,15%,1912.5,4.9
+10394,2025-07-28,West,Training,Direct,8,$450.00,0%,3600.0,4.4
+10395,2025-07-29,North,Cloud Storage,Partner,4,$300.00,0%,1200.0,4.4
+10396,2025-07-29,East,Support Plan,Partner,8,$650.00,0%,5200.0,5.0
+10397,2025-07-29,North,Support Plan,Online,7,$650.00,10%,4095.0,4.4
+10398,2025-07-29,North,Analytics Suite,Online,9,"$1,200.00",10%,9720.0,3.6
+10399,2025-07-30,South,Training,Online,12,$450.00,15%,4590.0,3.2
+10400,2025-07-30,North,Support Plan,Partner,6,$650.00,10%,3510.0,3.0
+10401,2025-07-30,North,Training,Online,8,$450.00,10%,3240.0,4.1
+10402,2025-07-31,West,Support Plan,Partner,10,$650.00,5%,6175.0,2.7
+10403,2025-07-31,North,Training,Direct,3,$450.00,0%,1350.0,3.8
+10404,2025-07-31,North,Training,Online,11,$450.00,10%,4455.0,4.2
+10405,2025-07-31,North,Cloud Storage,Partner,3,$300.00,0%,900.0,4.6
+10406,2025-08-01,West,Analytics Suite,Partner,7,"$1,200.00",0%,8400.0,3.9
+10407,2025-08-01,South,Analytics Suite,Online,4,"$1,200.00",0%,4800.0,
+10408,2025-08-02,North,Analytics Suite,Direct,7,"$1,200.00",0%,8400.0,4.4
+10409,2025-08-04,West,Analytics Suite,Partner,6,"$1,200.00",15%,6120.0,2.6
+10410,2025-08-04,North,Analytics Suite,Partner,4,"$1,200.00",15%,4080.0,2.8
+10411,2025-08-04,West,Cloud Storage,Online,8,$300.00,15%,2040.0,
+10412,2025-08-04,North,Cloud Storage,Direct,7,$300.00,0%,2100.0,
+10413,2025-08-04,North,Cloud Storage,Direct,3,$300.00,15%,765.0,4.1
+10414,2025-08-05,West,Training,Direct,6,$450.00,5%,2565.0,4.7
+10415,2025-08-06,East,Cloud Storage,Partner,3,$300.00,0%,900.0,4.7
+10416,2025-08-06,South,Training,Partner,2,$450.00,10%,810.0,3.1
+10417,2025-08-06,North,Support Plan,Online,9,$650.00,15%,4972.5,4.3
+10418,2025-08-07,East,Training,Online,7,$450.00,0%,3150.0,3.8
+10419,2025-08-07,North,Analytics Suite,Direct,4,"$1,200.00",15%,4080.0,3.9
+10420,2025-08-09,South,Support Plan,Online,9,$650.00,15%,4972.5,4.6
+10421,2025-08-09,North,Cloud Storage,Partner,8,$300.00,5%,2280.0,3.4
+10422,2025-08-09,North,Training,Online,4,$450.00,0%,1800.0,3.3
+10423,2025-08-10,East,Training,Partner,10,$450.00,15%,3825.0,
+10424,2025-08-10,North,Support Plan,Online,8,$650.00,0%,5200.0,5.0
+10425,2025-08-11,North,Analytics Suite,Partner,2,"$1,200.00",10%,2160.0,5.0
+10426,2025-08-11,North,Cloud Storage,Online,2,$300.00,15%,510.0,4.7
+10427,2025-08-12,East,Analytics Suite,Online,5,"$1,200.00",0%,6000.0,3.6
+10428,2025-08-12,West,Training,Direct,5,$450.00,10%,2025.0,3.6
+10429,2025-08-14,West,Analytics Suite,Direct,4,"$1,200.00",0%,4800.0,3.8
+10430,2025-08-14,North,Analytics Suite,Partner,5,"$1,200.00",10%,5400.0,4.1
+10431,2025-08-15,West,Support Plan,Partner,9,$650.00,0%,5850.0,3.8
+10432,2025-08-16,North,Training,Online,7,$450.00,5%,2992.5,3.9
+10433,2025-08-17,East,Analytics Suite,Partner,5,"$1,200.00",0%,6000.0,4.6
+10434,2025-08-17,North,Cloud Storage,Online,5,$300.00,15%,1275.0,4.8
+10435,2025-08-18,South,Training,Direct,9,$450.00,0%,4050.0,4.8
+10436,2025-08-18,West,Support Plan,Partner,2,$650.00,0%,1300.0,3.7
+10437,2025-08-18,South,Training,Partner,8,$450.00,0%,3600.0,3.6
+10438,2025-08-18,South,Support Plan,Online,8,$650.00,0%,5200.0,4.3
+10439,2025-08-19,West,Training,Direct,7,$450.00,15%,2677.5,3.8
+10440,2025-08-20,West,Training,Partner,4,$450.00,0%,1800.0,4.1
+10441,2025-08-20,North,Training,Direct,9,$450.00,0%,4050.0,3.8
+10442,2025-08-21,North,Training,Direct,8,$450.00,15%,3060.0,4.9
+10443,2025-08-21,South,Cloud Storage,Partner,6,$300.00,15%,1530.0,4.1
+10444,2025-08-21,South,Support Plan,Direct,5,$650.00,0%,3250.0,3.9
+10445,2025-08-22,North,Analytics Suite,Partner,8,"$1,200.00",0%,9600.0,4.4
+10446,2025-08-22,East,Support Plan,Partner,3,$650.00,0%,1950.0,4.4
+10447,2025-08-22,North,Training,Partner,3,$450.00,0%,1350.0,4.1
+10448,2025-08-23,South,Cloud Storage,Direct,4,$300.00,0%,1200.0,4.3
+10449,2025-08-23,North,Support Plan,Partner,11,$650.00,15%,6077.5,4.5
+10450,2025-08-23,East,Support Plan,Direct,4,$650.00,10%,2340.0,4.7
+10451,2025-08-23,North,Analytics Suite,Online,6,"$1,200.00",0%,7200.0,3.5
+10452,2025-08-24,North,Support Plan,Online,1,$650.00,0%,650.0,4.6
+10453,2025-08-24,North,Training,Online,3,$450.00,0%,1350.0,4.2
+10454,2025-08-26,East,Training,Direct,8,$450.00,15%,3060.0,3.6
+10455,2025-08-28,West,Analytics Suite,Online,4,"$1,200.00",15%,4080.0,2.7
+10456,2025-08-29,West,Training,Online,5,$450.00,5%,2137.5,4.2
+10457,2025-08-29,North,Cloud Storage,Partner,3,$300.00,0%,900.0,3.2
+10458,2025-08-29,South,Analytics Suite,Partner,2,"$1,200.00",0%,2400.0,4.2
+10459,2025-08-29,North,Support Plan,Direct,11,$650.00,0%,7150.0,3.5
+10460,2025-08-29,West,Training,Direct,8,$450.00,15%,3060.0,4.1
+10461,2025-08-30,North,Cloud Storage,Direct,7,$300.00,10%,1890.0,4.0
+10462,2025-08-30,North,Support Plan,Partner,7,$650.00,15%,3867.5,4.3
+10463,2025-08-30,East,Cloud Storage,Direct,6,$300.00,0%,1800.0,4.7
+10464,2025-08-30,South,Analytics Suite,Direct,6,"$1,200.00",0%,7200.0,4.2
+10465,2025-08-30,West,Analytics Suite,Online,13,"$1,200.00",15%,13260.0,4.1
+10466,2025-08-30,North,Support Plan,Direct,13,$650.00,0%,8450.0,4.6
+10467,2025-08-30,North,Training,Online,7,$450.00,15%,2677.5,4.5
+10468,2025-08-31,North,Cloud Storage,Direct,10,$300.00,10%,2700.0,3.9
+10469,2025-09-02,North,Support Plan,Direct,2,$650.00,5%,1235.0,3.7
+10470,2025-09-03,North,Support Plan,Direct,6,$650.00,0%,3900.0,5.0
+10471,2025-09-04,North,Support Plan,Direct,5,$650.00,5%,3087.5,4.2
+10472,2025-09-04,East,Training,Online,4,$450.00,0%,1800.0,5.0
+10473,2025-09-04,East,Cloud Storage,Online,7,$300.00,0%,2100.0,4.8
+10474,2025-09-05,East,Analytics Suite,Partner,4,"$1,200.00",0%,4800.0,
+10475,2025-09-05,East,Analytics Suite,Direct,8,"$1,200.00",0%,9600.0,2.6
+10476,2025-09-05,South,Support Plan,Online,6,$650.00,10%,3510.0,4.2
+10477,2025-09-06,North,Cloud Storage,Direct,3,$300.00,0%,900.0,4.7
+10478,2025-09-06,North,Training,Partner,8,$450.00,0%,3600.0,5.0
+10479,2025-09-07,East,Training,Online,2,$450.00,0%,900.0,5.0
+10480,2025-09-07,North,Support Plan,Online,10,$650.00,0%,6500.0,4.6
+10481,2025-09-07,North,Training,Online,3,$450.00,0%,1350.0,4.5
+10482,2025-09-08,South,Analytics Suite,Direct,2,"$1,200.00",15%,2040.0,5.0
+10483,2025-09-08,South,Support Plan,Partner,7,$650.00,0%,4550.0,4.4
+10484,2025-09-10,East,Cloud Storage,Direct,6,$300.00,5%,1710.0,3.9
+10485,2025-09-11,North,Support Plan,Partner,7,$650.00,0%,4550.0,3.2
+10486,2025-09-13,South,Cloud Storage,Direct,5,$300.00,10%,1350.0,3.7
+10487,2025-09-13,North,Support Plan,Partner,7,$650.00,0%,4550.0,3.8
+10488,2025-09-15,North,Training,Direct,6,$450.00,10%,2430.0,4.0
+10489,2025-09-16,North,Training,Partner,2,$450.00,0%,900.0,4.7
+10490,2025-09-17,North,Analytics Suite,Partner,9,"$1,200.00",10%,9720.0,4.4
+10491,2025-09-17,West,Training,Online,3,$450.00,0%,1350.0,4.9
+10492,2025-09-18,North,Analytics Suite,Direct,6,"$1,200.00",5%,6840.0,3.9
+10493,2025-09-18,North,Training,Online,2,$450.00,15%,765.0,3.8
+10494,2025-09-18,North,Training,Online,2,$450.00,0%,900.0,4.6
+10495,2025-09-19,East,Analytics Suite,Partner,10,"$1,200.00",15%,10200.0,3.6
+10496,2025-09-20,East,Cloud Storage,Online,2,$300.00,10%,540.0,3.2
+10497,2025-09-20,South,Analytics Suite,Direct,10,"$1,200.00",5%,11400.0,4.3
+10498,2025-09-20,East,Analytics Suite,Direct,12,"$1,200.00",0%,14400.0,4.6
+10499,2025-09-21,East,Cloud Storage,Direct,7,$300.00,0%,2100.0,3.8
+10500,2025-09-21,North,Training,Direct,6,$450.00,15%,2295.0,
+10501,2025-09-21,South,Support Plan,Online,6,$650.00,5%,3705.0,4.0
+10502,2025-09-21,North,Analytics Suite,Online,5,"$1,200.00",0%,6000.0,4.6
+10503,2025-09-21,West,Cloud Storage,Partner,5,$300.00,0%,1500.0,3.4
+10504,2025-09-22,North,Analytics Suite,Online,3,"$1,200.00",5%,3420.0,3.8
+10505,2025-09-22,East,Cloud Storage,Online,8,$300.00,0%,2400.0,4.2
+10506,2025-09-23,South,Cloud Storage,Direct,4,$300.00,15%,1020.0,4.7
+10507,2025-09-23,South,Training,Direct,8,$450.00,5%,3420.0,4.1
+10508,2025-09-23,East,Cloud Storage,Direct,7,$300.00,10%,1890.0,5.0
+10509,2025-09-24,North,Support Plan,Direct,7,$650.00,15%,3867.5,4.2
+10510,2025-09-24,North,Support Plan,Direct,4,$650.00,0%,2600.0,4.7
+10511,2025-09-24,East,Analytics Suite,Online,7,"$1,200.00",10%,7560.0,3.1
+10512,2025-09-25,West,Support Plan,Partner,9,$650.00,15%,4972.5,3.7
+10513,2025-09-26,North,Training,Partner,4,$450.00,0%,1800.0,4.5
+10514,2025-09-27,East,Training,Partner,9,$450.00,5%,3847.5,2.8
+10515,2025-09-28,West,Analytics Suite,Partner,6,"$1,200.00",10%,6480.0,4.5
+10516,2025-09-28,North,Training,Direct,4,$450.00,0%,1800.0,4.2
+10517,2025-09-29,North,Cloud Storage,Direct,5,$300.00,10%,1350.0,4.4
+10518,2025-09-29,East,Analytics Suite,Direct,7,"$1,200.00",0%,8400.0,4.8
+10519,2025-09-29,North,Support Plan,Direct,2,$650.00,10%,1170.0,4.2
+10520,2025-09-30,East,Cloud Storage,Partner,5,$300.00,15%,1275.0,3.5
+10521,2025-09-30,North,Support Plan,Direct,6,$650.00,10%,3510.0,
+10522,2025-10-01,North,Analytics Suite,Online,9,"$1,200.00",10%,9720.0,3.1
+10523,2025-10-01,East,Support Plan,Partner,8,$650.00,5%,4940.0,4.0
+10524,2025-10-01,North,Analytics Suite,Online,5,"$1,200.00",0%,6000.0,2.2
+10525,2025-10-01,East,Cloud Storage,Partner,11,$300.00,0%,3300.0,3.4
+10526,2025-10-02,East,Analytics Suite,Direct,10,"$1,200.00",5%,11400.0,4.4
+10527,2025-10-02,East,Cloud Storage,Partner,19,$300.00,10%,5130.0,4.2
+10528,2025-10-02,East,Training,Direct,10,$450.00,0%,4500.0,3.2
+10529,2025-10-02,North,Analytics Suite,Direct,8,"$1,200.00",0%,9600.0,3.7
+10530,2025-10-02,West,Support Plan,Partner,8,$650.00,10%,4680.0,3.5
+10531,2025-10-03,East,Training,Direct,7,$450.00,0%,3150.0,3.3
+10532,2025-10-03,North,Analytics Suite,Direct,8,"$1,200.00",0%,9600.0,5.0
+10533,2025-10-04,North,Support Plan,Partner,8,$650.00,15%,4420.0,4.3
+10534,2025-10-04,North,Cloud Storage,Partner,4,$300.00,0%,1200.0,4.4
+10535,2025-10-05,West,Support Plan,Online,10,$650.00,0%,6500.0,
+10536,2025-10-05,West,Support Plan,Direct,5,$650.00,5%,3087.5,4.6
+10537,2025-10-05,West,Support Plan,Partner,9,$650.00,10%,5265.0,4.7
+10538,2025-10-05,North,Cloud Storage,Partner,5,$300.00,0%,1500.0,3.5
+10539,2025-10-06,North,Training,Partner,7,$450.00,0%,3150.0,3.8
+10540,2025-10-06,North,Support Plan,Partner,10,$650.00,5%,6175.0,3.9
+10541,2025-10-07,West,Analytics Suite,Direct,6,"$1,200.00",15%,6120.0,4.5
+10542,2025-10-07,North,Cloud Storage,Online,8,$300.00,0%,2400.0,3.6
+10543,2025-10-08,East,Support Plan,Partner,6,$650.00,0%,3900.0,3.8
+10544,2025-10-08,North,Cloud Storage,Direct,3,$300.00,5%,855.0,5.0
+10545,2025-10-08,North,Cloud Storage,Direct,8,$300.00,0%,2400.0,4.8
+10546,2025-10-10,West,Support Plan,Online,11,$650.00,0%,7150.0,
+10547,2025-10-11,South,Training,Partner,5,$450.00,0%,2250.0,3.1
+10548,2025-10-11,South,Training,Online,5,$450.00,0%,2250.0,4.6
+10549,2025-10-11,North,Support Plan,Online,7,$650.00,0%,4550.0,4.2
+10550,2025-10-15,West,Training,Partner,7,$450.00,0%,3150.0,4.1
+10551,2025-10-16,East,Analytics Suite,Online,7,"$1,200.00",0%,8400.0,3.6
+10552,2025-10-17,South,Cloud Storage,Online,12,$300.00,15%,3060.0,3.1
+10553,2025-10-17,North,Cloud Storage,Direct,7,$300.00,0%,2100.0,3.8
+10554,2025-10-17,South,Analytics Suite,Direct,11,"$1,200.00",0%,13200.0,3.6
+10555,2025-10-17,East,Training,Online,4,$450.00,10%,1620.0,4.5
+10556,2025-10-17,North,Support Plan,Partner,5,$650.00,0%,3250.0,4.4
+10557,2025-10-18,North,Support Plan,Partner,4,$650.00,0%,2600.0,4.5
+10558,2025-10-18,North,Cloud Storage,Partner,7,$300.00,5%,1995.0,4.7
+10559,2025-10-19,South,Support Plan,Direct,10,$650.00,5%,6175.0,3.0
+10560,2025-10-19,North,Support Plan,Online,7,$650.00,15%,3867.5,3.9
+10561,2025-10-20,North,Training,Partner,9,$450.00,10%,3645.0,4.5
+10562,2025-10-20,West,Cloud Storage,Online,7,$300.00,15%,1785.0,4.5
+10563,2025-10-21,East,Analytics Suite,Direct,6,"$1,200.00",0%,7200.0,2.9
+10564,2025-10-21,East,Support Plan,Online,8,$650.00,0%,5200.0,4.0
+10565,2025-10-22,West,Analytics Suite,Online,8,"$1,200.00",0%,9600.0,4.1
+10566,2025-10-22,North,Analytics Suite,Online,8,"$1,200.00",0%,9600.0,4.6
+10567,2025-10-23,East,Analytics Suite,Partner,5,"$1,200.00",10%,5400.0,4.5
+10568,2025-10-23,South,Support Plan,Partner,5,$650.00,10%,2925.0,3.6
+10569,2025-10-24,East,Training,Direct,12,$450.00,15%,4590.0,4.2
+10570,2025-10-25,East,Training,Direct,8,$450.00,10%,3240.0,4.4
+10571,2025-10-25,South,Training,Partner,10,$450.00,15%,3825.0,4.2
+10572,2025-10-25,West,Cloud Storage,Online,6,$300.00,0%,1800.0,4.2
+10573,2025-10-25,East,Support Plan,Online,9,$650.00,0%,5850.0,4.0
+10574,2025-10-25,South,Training,Online,10,$450.00,5%,4275.0,3.7
+10575,2025-10-25,North,Analytics Suite,Online,8,"$1,200.00",15%,8160.0,4.3
+10576,2025-10-26,East,Analytics Suite,Partner,13,"$1,200.00",15%,13260.0,4.6
+10577,2025-10-27,North,Cloud Storage,Online,7,$300.00,0%,2100.0,2.8
+10578,2025-10-28,East,Training,Direct,8,$450.00,5%,3420.0,5.0
+10579,2025-10-28,North,Analytics Suite,Partner,5,"$1,200.00",0%,6000.0,4.1
+10580,2025-10-29,North,Support Plan,Direct,11,$650.00,0%,7150.0,2.3
+10581,2025-10-29,North,Training,Online,9,$450.00,5%,3847.5,3.0
+10582,2025-10-29,West,Training,Direct,9,$450.00,0%,4050.0,4.3
+10583,2025-10-30,West,Cloud Storage,Partner,12,$300.00,0%,3600.0,4.4
+10584,2025-10-30,North,Support Plan,Partner,14,$650.00,0%,9100.0,4.6
+10585,2025-10-31,North,Support Plan,Online,13,$650.00,15%,7182.5,4.2
+10586,2025-10-31,East,Support Plan,Online,5,$650.00,0%,3250.0,4.5
+10587,2025-10-31,North,Cloud Storage,Partner,6,$300.00,10%,1620.0,4.5
+10588,2025-10-31,North,Cloud Storage,Direct,12,$300.00,15%,3060.0,3.8
+10589,2025-11-01,North,Training,Partner,4,$450.00,0%,1800.0,
+10590,2025-11-03,East,Support Plan,Partner,5,$650.00,15%,2762.5,2.8
+10591,2025-11-03,North,Analytics Suite,Partner,7,"$1,200.00",15%,7140.0,3.9
+10592,2025-11-04,South,Cloud Storage,Partner,6,$300.00,0%,1800.0,4.2
+10593,2025-11-04,North,Cloud Storage,Direct,5,$300.00,0%,1500.0,4.1
+10594,2025-11-04,North,Analytics Suite,Online,9,"$1,200.00",15%,9180.0,3.5
+10595,2025-11-04,East,Support Plan,Online,14,$650.00,10%,8190.0,4.3
+10596,2025-11-04,North,Cloud Storage,Partner,6,$300.00,5%,1710.0,3.6
+10597,2025-11-05,East,Support Plan,Partner,6,$650.00,15%,3315.0,
+10598,2025-11-05,South,Support Plan,Direct,6,$650.00,0%,3900.0,3.9
+10599,2025-11-05,South,Training,Direct,11,$450.00,10%,4455.0,4.2
+10600,2025-11-05,South,Analytics Suite,Online,7,"$1,200.00",5%,7980.0,5.0
+10601,2025-11-05,North,Cloud Storage,Direct,8,$300.00,15%,2040.0,3.9
+10602,2025-11-05,West,Support Plan,Online,3,$650.00,0%,1950.0,4.0
+10603,2025-11-06,East,Training,Online,5,$450.00,0%,2250.0,4.9
+10604,2025-11-06,East,Support Plan,Direct,5,$650.00,0%,3250.0,4.2
+10605,2025-11-06,South,Analytics Suite,Direct,8,"$1,200.00",5%,9120.0,3.6
+10606,2025-11-07,West,Training,Online,7,$450.00,0%,3150.0,3.9
+10607,2025-11-08,North,Support Plan,Online,8,$650.00,5%,4940.0,3.2
+10608,2025-11-08,South,Support Plan,Partner,7,$650.00,10%,4095.0,3.8
+10609,2025-11-09,North,Training,Partner,8,$450.00,15%,3060.0,
+10610,2025-11-09,North,Support Plan,Online,13,$650.00,10%,7605.0,4.6
+10611,2025-11-09,East,Analytics Suite,Partner,5,"$1,200.00",5%,5700.0,3.5
+10612,2025-11-10,North,Cloud Storage,Direct,8,$300.00,10%,2160.0,4.1
+10613,2025-11-11,South,Analytics Suite,Partner,240,"$1,200.00",0%,288000.0,3.6
+10614,2025-11-11,North,Cloud Storage,Online,4,$300.00,0%,1200.0,3.4
+10615,2025-11-12,South,Training,Partner,5,$450.00,0%,2250.0,3.9
+10616,2025-11-13,North,Analytics Suite,Online,14,"$1,200.00",0%,16800.0,4.1
+10617,2025-11-13,South,Training,Online,9,$450.00,10%,3645.0,3.2
+10618,2025-11-13,East,Support Plan,Partner,7,$650.00,15%,3867.5,3.2
+10619,2025-11-13,North,Cloud Storage,Partner,8,$300.00,5%,2280.0,4.9
+10620,2025-11-15,West,Support Plan,Online,6,$650.00,10%,3510.0,4.6
+10621,2025-11-15,East,Analytics Suite,Direct,7,"$1,200.00",5%,7980.0,4.1
+10622,2025-11-15,East,Analytics Suite,Direct,12,"$1,200.00",5%,13680.0,
+10623,2025-11-16,West,Analytics Suite,Online,5,"$1,200.00",0%,6000.0,4.2
+10624,2025-11-16,South,Analytics Suite,Direct,5,"$1,200.00",5%,5700.0,3.3
+10625,2025-11-16,East,Cloud Storage,Partner,7,$300.00,0%,2100.0,4.4
+10626,2025-11-16,East,Training,Partner,9,$450.00,0%,4050.0,3.0
+10627,2025-11-17,West,Support Plan,Direct,4,$650.00,0%,2600.0,3.7
+10628,2025-11-17,East,Analytics Suite,Partner,7,"$1,200.00",5%,7980.0,3.6
+10629,2025-11-18,North,Training,Partner,7,$450.00,0%,3150.0,4.0
+10630,2025-11-18,West,Cloud Storage,Online,2,$300.00,10%,540.0,4.4
+10631,2025-11-18,North,Training,Online,10,$450.00,0%,4500.0,4.4
+10632,2025-11-19,North,Support Plan,Partner,4,$650.00,5%,2470.0,4.4
+10633,2025-11-19,North,Analytics Suite,Direct,8,"$1,200.00",0%,9600.0,4.4
+10634,2025-11-19,West,Cloud Storage,Online,9,$300.00,15%,2295.0,4.3
+10635,2025-11-21,North,Analytics Suite,Direct,5,"$1,200.00",10%,5400.0,4.1
+10636,2025-11-21,East,Training,Online,3,$450.00,5%,1282.5,4.2
+10637,2025-11-21,South,Support Plan,Online,7,$650.00,10%,4095.0,3.8
+10638,2025-11-22,West,Support Plan,Partner,3,$650.00,5%,1852.5,5.0
+10639,2025-11-23,East,Support Plan,Direct,8,$650.00,10%,4680.0,3.4
+10640,2025-11-23,East,Training,Direct,5,$450.00,0%,2250.0,4.1
+10641,2025-11-24,North,Support Plan,Partner,10,$650.00,0%,6500.0,4.0
+10642,2025-11-24,East,Cloud Storage,Online,6,$300.00,0%,1800.0,4.0
+10643,2025-11-24,North,Cloud Storage,Partner,10,$300.00,15%,2550.0,4.2
+10644,2025-11-25,East,Support Plan,Online,11,$650.00,0%,7150.0,
+10645,2025-11-25,South,Support Plan,Direct,5,$650.00,0%,3250.0,4.2
+10646,2025-11-26,North,Cloud Storage,Partner,4,$300.00,0%,1200.0,3.7
+10647,2025-11-26,North,Support Plan,Partner,6,$650.00,0%,3900.0,4.4
+10648,2025-11-26,East,Cloud Storage,Partner,9,$300.00,0%,2700.0,4.1
+10649,2025-11-27,South,Analytics Suite,Partner,9,"$1,200.00",0%,10800.0,4.5
+10650,2025-11-28,East,Cloud Storage,Direct,3,$300.00,0%,900.0,4.5
+10651,2025-11-28,South,Support Plan,Direct,9,$650.00,5%,5557.5,3.4
+10652,2025-11-28,North,Support Plan,Partner,8,$650.00,0%,5200.0,3.8
+10653,2025-11-29,West,Training,Online,11,$450.00,5%,4702.5,3.3
+10654,2025-11-29,West,Analytics Suite,Direct,4,"$1,200.00",10%,4320.0,3.1
+10655,2025-11-30,North,Training,Partner,6,$450.00,5%,2565.0,3.8
+10656,2025-11-30,North,Training,Direct,6,$450.00,10%,2430.0,4.5
+10657,2025-11-30,North,Cloud Storage,Partner,6,$300.00,10%,1620.0,4.3
+10658,2025-11-30,East,Cloud Storage,Direct,4,$300.00,15%,1020.0,4.4
+10659,2025-12-01,South,Analytics Suite,Direct,7,"$1,200.00",10%,7560.0,4.3
+10660,2025-12-01,North,Cloud Storage,Online,3,$300.00,0%,900.0,4.2
+10661,2025-12-01,South,Cloud Storage,Online,6,$300.00,0%,1800.0,2.7
+10662,2025-12-01,North,Cloud Storage,Direct,2,$300.00,0%,600.0,4.2
+10663,2025-12-02,South,Cloud Storage,Online,8,$300.00,5%,2280.0,5.0
+10664,2025-12-02,East,Training,Partner,7,$450.00,0%,3150.0,3.5
+10665,2025-12-03,East,Cloud Storage,Partner,2,$300.00,0%,600.0,3.7
+10666,2025-12-03,North,Cloud Storage,Partner,4,$300.00,0%,1200.0,3.6
+10667,2025-12-03,North,Cloud Storage,Direct,11,$300.00,15%,2805.0,3.9
+10668,2025-12-04,North,Training,Online,3,$450.00,5%,1282.5,3.9
+10669,2025-12-05,South,Support Plan,Direct,17,$650.00,15%,9392.5,3.2
+10670,2025-12-05,East,Analytics Suite,Direct,7,"$1,200.00",10%,7560.0,4.1
+10671,2025-12-07,North,Analytics Suite,Online,8,"$1,200.00",0%,9600.0,3.7
+10672,2025-12-09,East,Training,Partner,11,$450.00,5%,4702.5,3.9
+10673,2025-12-09,West,Support Plan,Direct,9,$650.00,15%,4972.5,
+10674,2025-12-10,East,Training,Online,7,$450.00,0%,3150.0,3.4
+10675,2025-12-10,North,Analytics Suite,Partner,7,"$1,200.00",10%,7560.0,3.8
+10676,2025-12-10,East,Cloud Storage,Partner,8,$300.00,10%,2160.0,4.1
+10677,2025-12-11,North,Support Plan,Direct,3,$650.00,0%,1950.0,3.9
+10678,2025-12-11,West,Training,Online,11,$450.00,0%,4950.0,4.1
+10679,2025-12-11,North,Training,Direct,12,$450.00,0%,5400.0,3.7
+10680,2025-12-11,East,Analytics Suite,Direct,5,"$1,200.00",0%,6000.0,4.6
+10681,2025-12-12,North,Support Plan,Partner,8,$650.00,0%,5200.0,3.9
+10682,2025-12-13,North,Analytics Suite,Partner,11,"$1,200.00",0%,13200.0,4.9
+10683,2025-12-13,West,Training,Partner,6,$450.00,10%,2430.0,3.2
+10684,2025-12-13,North,Analytics Suite,Direct,5,"$1,200.00",0%,6000.0,5.0
+10685,2025-12-13,West,Analytics Suite,Direct,8,"$1,200.00",5%,9120.0,4.6
+10686,2025-12-14,North,Analytics Suite,Direct,8,"$1,200.00",0%,9600.0,3.6
+10687,2025-12-14,North,Support Plan,Direct,13,$650.00,0%,8450.0,4.7
+10688,2025-12-14,West,Support Plan,Partner,7,$650.00,5%,4322.5,4.6
+10689,2025-12-14,South,Training,Partner,6,$450.00,0%,2700.0,4.6
+10690,2025-12-16,West,Support Plan,Direct,8,$650.00,0%,5200.0,4.6
+10691,2025-12-17,North,Cloud Storage,Partner,7,$300.00,0%,2100.0,3.7
+10692,2025-12-17,West,Training,Online,5,$450.00,0%,2250.0,5.0
+10693,2025-12-17,East,Training,Partner,6,$450.00,15%,2295.0,4.1
+10694,2025-12-19,North,Support Plan,Partner,14,$650.00,0%,9100.0,4.0
+10695,2025-12-20,West,Cloud Storage,Partner,10,$300.00,10%,2700.0,4.7
+10696,2025-12-20,North,Cloud Storage,Online,11,$300.00,15%,2805.0,5.0
+10697,2025-12-20,North,Training,Direct,8,$450.00,10%,3240.0,3.7
+10698,2025-12-20,South,Training,Direct,7,$450.00,0%,3150.0,4.6
+10699,2025-12-20,South,Support Plan,Online,8,$650.00,15%,4420.0,4.7
+10700,2025-12-20,North,Cloud Storage,Partner,10,$300.00,0%,3000.0,4.4
+10701,2025-12-21,East,Training,Online,4,$450.00,15%,1530.0,3.4
+10702,2025-12-21,East,Cloud Storage,Online,11,$300.00,15%,2805.0,3.5
+10703,2025-12-21,West,Cloud Storage,Partner,5,$300.00,0%,1500.0,4.2
+10704,2025-12-21,North,Training,Direct,9,$450.00,15%,3442.5,4.0
+10705,2025-12-24,North,Analytics Suite,Partner,4,"$1,200.00",0%,4800.0,4.5
+10706,2025-12-24,East,Training,Direct,6,$450.00,15%,2295.0,4.7
+10707,2025-12-25,North,Support Plan,Direct,7,$650.00,0%,4550.0,
+10708,2025-12-27,North,Cloud Storage,Partner,8,$300.00,10%,2160.0,4.0
+10709,2025-12-27,West,Analytics Suite,Online,9,"$1,200.00",0%,10800.0,
+10710,2025-12-27,North,Analytics Suite,Direct,7,"$1,200.00",10%,7560.0,2.9
+10711,2025-12-27,North,Cloud Storage,Direct,8,$300.00,15%,2040.0,3.4
+10712,2025-12-28,North,Analytics Suite,Direct,14,"$1,200.00",0%,16800.0,4.3
+10713,2025-12-29,North,Analytics Suite,Direct,4,"$1,200.00",15%,4080.0,4.0
+10714,2025-12-29,East,Cloud Storage,Direct,10,$300.00,0%,3000.0,3.9
+10715,2025-12-29,North,Cloud Storage,Online,5,$300.00,0%,1500.0,4.0
+10716,2025-12-30,West,Analytics Suite,Direct,6,"$1,200.00",15%,6120.0,4.3
+10717,2025-12-30,North,Support Plan,Partner,11,$650.00,15%,6077.5,4.7
+10718,2025-12-30,West,Cloud Storage,Partner,7,$300.00,0%,2100.0,4.8
+10719,2025-12-31,North,Training,Online,8,$450.00,10%,3240.0,4.6
