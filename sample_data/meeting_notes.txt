@@ -1,0 +1,29 @@
+Product Strategy Meeting - Q3 Planning
+
+Date: 8 July 2026
+Attendees: Priya Shah (Head of Product), Tom Becker (Engineering Manager), Lena Ortiz (Marketing), Ahmed Khan (Finance)
+
+Summary of discussion
+Priya opened the meeting by reviewing Q2 results. Revenue grew 18% to $3.4 million, driven mainly by the enterprise tier. Customer churn fell to 4.2%, the lowest level this year.
+
+The team agreed to launch the new analytics dashboard on 15 September 2026. Tom raised a concern that the data-export feature may slip because two engineers are moving to the security project. There is a risk of delay if hiring for the open backend role is not completed by August.
+
+Lena presented the launch campaign. The marketing budget for the launch is $120,000, and the campaign will focus on existing enterprise customers in London and New York.
+
+Ahmed confirmed that finance approved the budget. He asked whether the pricing for the analytics add-on has been finalised?
+
+Decisions
+The team decided to keep the add-on price at $49 per user per month for the first year.
+The team agreed to postpone the mobile app redesign to Q4.
+
+Action items
+Tom will publish the revised engineering timeline by 18 July 2026.
+Lena will send the campaign brief to the agency by 22 July 2026.
+Ahmed will prepare the revenue forecast for the board meeting.
+Priya needs to confirm the launch date with the sales leadership team.
+
+Open questions
+Should the data-export feature ship in the first release?
+Who will own customer onboarding for the new dashboard?
+
+Contact: priya.shah@example.com

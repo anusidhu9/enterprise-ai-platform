@@ -180,3 +180,40 @@ class AIResultOut(BaseModel):
 class Page(BaseModel):
     total: int
     items: list[Any]
+
+
+# ------------------------------------------------------------ documents ---
+class DocumentOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    filename: str
+    file_type: str
+    size_bytes: int
+    page_count: int | None
+    word_count: int
+    stats: dict[str, Any]
+    analyzed: bool = False
+    created_at: datetime
+
+
+class DocumentDetail(DocumentOut):
+    text: str
+    analysis: dict[str, Any] | None
+
+
+class UploadResponse(BaseModel):
+    document: DocumentOut
+    warnings: list[str]
+
+
+class AskRequest(BaseModel):
+    question: str = Field(min_length=3, max_length=2000)
+
+
+class AnalysisResponse(BaseModel):
+    document_id: int
+    analysis: dict[str, Any]
+    cached: bool
+    truncated: bool
+    usage: UsageInfo | None
