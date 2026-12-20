@@ -107,7 +107,7 @@ def time_trends(df: pd.DataFrame, date_col: str, numeric: list[str],
     span = int((dates[valid].max() - dates[valid].min()).days)
     freq, unit = _period(span)
     periods = dates[valid].dt.to_period(freq)
-    frame = df.loc[valid, numeric[:max_metrics]].assign(_period=periods.values)
+    frame = df.loc[valid, numeric[:max_metrics]].assign(_period=periods.array)
     grouped = frame.groupby("_period", sort=True)
     counts = grouped.size()
     keep = counts.index

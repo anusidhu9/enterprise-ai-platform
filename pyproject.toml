@@ -11,6 +11,7 @@ pythonpath = ["backend", "."]
 addopts = "-ra --strict-markers"
 markers = [
     "integration: tests that exercise the HTTP API end to end",
+    "frontend: Streamlit page tests run against the backend in-process",
 ]
 filterwarnings = [
     "ignore::DeprecationWarning",

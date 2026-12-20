@@ -4,9 +4,6 @@
 pytest>=8.0
 pytest-cov>=5.0
 
-# Generates the sample PDF used by tests and demos (scripts/make_samples.py)
-fpdf2>=2.7
-
 # Captures documentation screenshots (scripts/capture_screenshots.py)
 # Install browsers afterwards with: python -m playwright install chromium
 playwright>=1.45
