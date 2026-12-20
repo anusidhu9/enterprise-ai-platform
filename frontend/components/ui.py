@@ -50,7 +50,7 @@ def usage_caption(usage: dict[str, Any] | None) -> None:
         return
     approx = " (estimated)" if usage.get("tokens_estimated") else ""
     st.caption(f"{usage['provider']} · {usage['model']} · {usage['input_tokens']:,} in / "
-               f"{usage['output_tokens']:,} out tokens{approx} · {usage['latency_ms']:,.0f} ms")
+               f"{usage['output_tokens']:,} out tokens{approx} · {fmt_duration(usage['latency_ms'])}")
 
 
 def status_label(status: str) -> str:
@@ -79,6 +79,12 @@ def download_buttons(name: str, text: str | None = None, data: Any = None, key: 
 
 def lines(text: str) -> list[str]:
     return [line.strip() for line in (text or "").splitlines() if line.strip()]
+
+
+def fmt_duration(ms: float | None) -> str:
+    """Milliseconds below one second, seconds above: local models take tens of seconds."""
+    ms = ms or 0
+    return f"{ms:,.0f} ms" if ms < 1000 else f"{ms / 1000:,.1f} s"
 
 
 def fmt_number(value: Any, digits: int = 2) -> str:

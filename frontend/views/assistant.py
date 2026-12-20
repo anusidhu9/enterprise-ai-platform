@@ -5,7 +5,7 @@ from __future__ import annotations
 import streamlit as st
 
 import api_client as api
-from components.ui import call, header, succeeded
+from components.ui import call, fmt_duration, header, succeeded
 
 PERSONAS = {"general": "General assistant", "analyst": "Business analyst", "writer": "Writer & editor",
             "support": "Customer support", "technical": "Technical expert"}
@@ -85,7 +85,7 @@ def _chat(conv_id: int, docs: list[dict]) -> None:
             st.markdown(msg["content"])
             if msg["role"] == "assistant" and msg.get("output_tokens") is not None:
                 st.caption(f"{msg['input_tokens']:,} in / {msg['output_tokens']:,} out tokens · "
-                           f"{msg['latency_ms'] or 0:,.0f} ms")
+                           f"{fmt_duration(msg['latency_ms'])}")
 
     if prompt := st.chat_input("Ask anything, e.g. 'Summarize this: …' or 'Draft an email about …'"):
         with st.chat_message("user"):

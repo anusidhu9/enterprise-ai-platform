@@ -7,7 +7,7 @@ import streamlit as st
 
 import api_client as api
 from components import charts
-from components.ui import call, header
+from components.ui import call, fmt_duration, header
 
 WINDOWS = {7: "Last 7 days", 30: "Last 30 days", 90: "Last 90 days", 365: "Last 12 months"}
 
@@ -30,8 +30,8 @@ def render() -> None:
     cols[1].metric("Success rate", f"{s['success_rate']:.1f}%")
     cols[2].metric("Tokens", f"{s['total_tokens']:,}")
     cols[3].metric("Est. cost", f"${s['cost_usd']:,.4f}")
-    cols[4].metric("Median latency", f"{s['p50_latency_ms'] or 0:,.0f} ms")
-    cols[5].metric("p95 latency", f"{s['p95_latency_ms'] or 0:,.0f} ms")
+    cols[4].metric("Median latency", fmt_duration(s["p50_latency_ms"]))
+    cols[5].metric("p95 latency", fmt_duration(s["p95_latency_ms"]))
     if s["estimated_token_calls"]:
         st.caption(f"{s['estimated_token_calls']:,} call(s) used estimated token counts (offline mode).")
 

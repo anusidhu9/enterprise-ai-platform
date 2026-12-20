@@ -17,6 +17,7 @@ end up in your own workspace.
 from __future__ import annotations
 
 import argparse
+import re
 from pathlib import Path
 
 import httpx
@@ -24,22 +25,27 @@ import httpx
 ROOT = Path(__file__).resolve().parents[1]
 SAMPLES = ROOT / "sample_data"
 
-# (file name, url path, tab to open or None, wait-for text)
+# (file name, url path, (role, name) of a tab or button to click first or None, wait-for text)
 SHOTS = [
     ("01_home.png", "", None, "Last 30 days"),  # the default page lives at the root
-    ("02_assistant.png", "assistant", None, "Conversations"),
+    # Open the seeded conversation so the shot shows the model's reply.
+    ("02_assistant.png", "assistant", ("button", "What is the marketing"),
+     "What is the marketing budget for the launch?"),
     ("03_content.png", "content", None, "Content type"),
-    ("04_documents.png", "documents", "Analysis", "Action items"),
-    ("05_analysis_findings.png", "analysis", "Findings", "Trends"),
+    ("04_documents.png", "documents", ("tab", "Analysis"), "Action items"),
+    ("05_analysis_findings.png", "analysis", ("tab", "Findings"), "Trends"),
     ("06_analysis_overview.png", "analysis", None, "Distribution"),
-    ("07_workflows.png", "workflows", None, "steps"),
+    ("07_workflows.png", "workflows", None, "Run workflow"),
     ("08_prompts.png", "prompts", None, "User prompt"),
     ("09_usage.png", "usage", None, "Calls per day"),
 ]
 
 
 def seed(backend: str) -> None:
-    api = httpx.Client(base_url=backend.rstrip("/") + "/api/v1", timeout=120)
+    # Local models can take minutes per call; a failed seed call must stop the run
+    # rather than leave empty pages in the screenshots.
+    api = httpx.Client(base_url=backend.rstrip("/") + "/api/v1", timeout=300,
+                       event_hooks={"response": [lambda r: r.raise_for_status()]})
     if not api.get("/documents").json():
         doc = api.post("/documents", files={"file": ("meeting_notes.txt",
                                                      (SAMPLES / "meeting_notes.txt").read_bytes())}).json()
@@ -63,11 +69,13 @@ def capture(frontend: str, out: Path) -> None:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": 1440, "height": 1000}, device_scale_factor=1)
-        for name, path, tab, wait_for in SHOTS:
+        for name, path, click, wait_for in SHOTS:
             page.goto(f"{frontend.rstrip('/')}/{path}")
             page.wait_for_selector("[data-testid='stAppViewContainer']")
-            if tab:
-                page.get_by_role("tab", name=tab).click()
+            if click:  # (role, text in its accessible name): a tab or button to open first
+                role, label = click
+                page.get_by_role(role, name=re.compile(re.escape(label))).first.click()
+                page.mouse.move(1400, 990)  # park the pointer on empty space: no hover effects
             page.get_by_text(wait_for).first.wait_for(timeout=60_000)
             page.wait_for_timeout(1500)  # let charts finish animating
             page.screenshot(path=str(out / name), full_page=True)

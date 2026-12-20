@@ -26,3 +26,12 @@ def test_api_error_describe_lists_field_errors():
     err = api_client.ApiError("Request validation failed.",
                               details={"errors": [{"field": "topic", "message": "Field required"}, "plain"]})
     assert err.describe() == "Request validation failed.\n- topic: Field required\n- plain"
+
+
+def test_fmt_duration_switches_to_seconds():
+    from components.ui import fmt_duration
+
+    assert fmt_duration(None) == "0 ms"
+    assert fmt_duration(850.4) == "850 ms"
+    assert fmt_duration(10_679) == "10.7 s"
+    assert fmt_duration(64_265) == "64.3 s"
