@@ -18,7 +18,7 @@ from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app.api.deps import require_api_key
-from app.api.routes import assistant, content, documents, extraction, health, history
+from app.api.routes import assistant, content, documents, extraction, health, history, workflows
 from app.core.config import get_settings
 from app.core.exceptions import PlatformError
 from app.core.logging import configure_logging, get_logger
@@ -118,7 +118,7 @@ def create_app() -> FastAPI:
 
     app.include_router(health.router, prefix=API_PREFIX)  # public: used by probes
     protected = [Depends(require_api_key)]
-    for module in (assistant, content, documents, extraction, history):
+    for module in (assistant, content, documents, extraction, history, workflows):
         app.include_router(module.router, prefix=API_PREFIX, dependencies=protected)
     return app
 

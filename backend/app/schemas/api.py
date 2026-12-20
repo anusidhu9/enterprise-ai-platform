@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 from typing import Any, Literal
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from app.llm.base import LLMResponse
 
@@ -217,3 +217,63 @@ class AnalysisResponse(BaseModel):
     cached: bool
     truncated: bool
     usage: UsageInfo | None
+
+
+# ------------------------------------------------------------ workflows ---
+class WorkflowOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    name: str
+    description: str
+    input_label: str
+    steps: list[dict[str, Any]]
+    is_builtin: bool
+    created_at: datetime
+
+
+class CloneRequest(BaseModel):
+    name: str | None = Field(default=None, max_length=200)
+
+
+class RunRequest(BaseModel):
+    input_text: str | None = Field(default=None, max_length=MAX_TEXT)
+    document_id: int | None = None
+
+    @model_validator(mode="after")
+    def _one_source(self) -> RunRequest:
+        has_text = bool(self.input_text and self.input_text.strip())
+        if has_text == (self.document_id is not None):
+            raise ValueError("Provide exactly one of input_text or document_id.")
+        return self
+
+
+class RunSummary(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    workflow_id: int
+    status: str
+    error: str | None
+    started_at: datetime
+    finished_at: datetime | None
+    duration_ms: float | None
+
+
+class RunOut(RunSummary):
+    input_text: str
+    step_results: list[dict[str, Any]]
+    final_output: dict[str, Any] | None
+    usage: dict[str, int]
+
+    @classmethod
+    def from_run(cls, run: Any) -> RunOut:
+        results = run.step_results or []
+        usage = {
+            "input_tokens": sum(r.get("input_tokens", 0) for r in results),
+            "output_tokens": sum(r.get("output_tokens", 0) for r in results),
+            "steps_completed": sum(1 for r in results if r.get("status") == "completed"),
+        }
+        return cls.model_validate({**RunSummary.model_validate(run).model_dump(),
+                                   "input_text": run.input_text, "step_results": results,
+                                   "final_output": run.final_output, "usage": usage})
