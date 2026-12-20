@@ -1,5 +1,7 @@
 # Enterprise AI Platform
 
+[![Tests](https://github.com/anusidhu9/enterprise-ai-platform/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/anusidhu9/enterprise-ai-platform/actions/workflows/tests.yml)
+
 An LLM-powered workspace for business teams: a conversational assistant, content generation,
 information extraction, document intelligence, workflow automation and data analysis, with a
 versioned prompt library and usage analytics behind every call.
