@@ -25,8 +25,9 @@ def render() -> None:
     if health is None:
         st.info("Start the backend with `uvicorn app.main:app --app-dir backend` and reload this page.")
         return
-    mode = "offline demo mode (local NLP, no API key)" if health["llm_provider"] == "mock" \
-        else f"Claude · {health['llm_model']}"
+    mode = {"mock": "offline demo mode (local NLP, no API key)",
+            "ollama": f"local model via Ollama · {health['llm_model']}"}.get(
+        health["llm_provider"], f"Claude · {health['llm_model']}")
     st.success(f"Backend connected · {mode}", icon="✅")
 
     overview = call(api.get, "/usage/overview") or {}

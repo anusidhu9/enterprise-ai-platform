@@ -155,6 +155,15 @@ def test_switching_to_anthropic_without_credentials_is_refused(client, monkeypat
     assert client.get(f"{API}/settings/llm").json()["provider"] == "mock"  # unchanged
 
 
+def test_switching_to_unreachable_ollama_is_rejected(client):
+    status = client.get(f"{API}/settings/llm").json()
+    assert "ollama" in status["providers"] and status["ollama"]["reachable"] is False
+    assert status["default_models"]["ollama"] == "qwen2.5:3b"
+    resp = client.put(f"{API}/settings/llm", json={"provider": "ollama"})
+    assert resp.status_code == 503 and "Is it running" in resp.json()["error"]["message"]
+    assert client.get(f"{API}/settings/llm").json()["provider"] == "mock"  # unchanged
+
+
 @pytest.mark.parametrize("body", [{"provider": "openai"}, {"effort": "extreme"}, {"max_tokens": 10},
                                   {"api_key": "sk-123"}])
 def test_settings_validation(client, body):

@@ -18,7 +18,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
 Effort = Literal["low", "medium", "high", "xhigh", "max"]
-ProviderName = Literal["mock", "anthropic"]
+ProviderName = Literal["mock", "anthropic", "ollama"]
 
 
 class Settings(BaseSettings):
@@ -45,6 +45,11 @@ class Settings(BaseSettings):
     llm_timeout_seconds: float = Field(default=120.0, gt=0)
     llm_enable_fallbacks: bool = True
     anthropic_api_key: SecretStr | None = None
+
+    # --- Ollama (local models) ---
+    ollama_base_url: str = "http://localhost:11434"
+    ollama_model: str = "qwen2.5:3b"
+    ollama_num_ctx: int = Field(default=16384, ge=2048, le=1_048_576)
 
     llm_input_cost_per_mtok: float = Field(default=4.0, ge=0)
     llm_output_cost_per_mtok: float = Field(default=20.0, ge=0)

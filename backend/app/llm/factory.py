@@ -32,11 +32,20 @@ _override: LLMRuntimeConfig | None = None
 _cache: dict[LLMRuntimeConfig, LLMProvider] = {}
 
 
+PROVIDERS = ("mock", "anthropic", "ollama")
+
+
+def default_model(provider: str) -> str:
+    """The model a provider uses unless one is chosen: Ollama has its own setting."""
+    s = get_settings()
+    return s.ollama_model if provider == "ollama" else s.llm_model
+
+
 def default_config() -> LLMRuntimeConfig:
     s = get_settings()
     return LLMRuntimeConfig(
         provider=s.llm_provider,
-        model=s.llm_model,
+        model=default_model(s.llm_provider),
         effort=s.llm_effort,
         max_tokens=s.llm_max_tokens,
         enable_fallbacks=s.llm_enable_fallbacks,
@@ -47,11 +56,20 @@ def current_config() -> LLMRuntimeConfig:
     return _override or default_config()
 
 
+def candidate_config(**changes: Any) -> LLMRuntimeConfig:
+    """The configuration ``changes`` would produce. Switching provider without
+    naming a model selects that provider's default model."""
+    clean = {k: v for k, v in changes.items() if v is not None}
+    current = current_config()
+    if clean.get("provider", current.provider) != current.provider and "model" not in clean:
+        clean["model"] = default_model(clean["provider"])
+    return replace(current, **clean)
+
+
 def update_config(**changes: Any) -> LLMRuntimeConfig:
     global _override
-    clean = {k: v for k, v in changes.items() if v is not None}
     with _lock:
-        _override = replace(current_config(), **clean)
+        _override = candidate_config(**changes)
     return _override
 
 
@@ -95,6 +113,17 @@ def build_provider(config: LLMRuntimeConfig | None = None) -> LLMProvider:
                 timeout=s.llm_timeout_seconds,
                 enable_fallbacks=config.enable_fallbacks,
             )
+        elif config.provider == "ollama":
+            from app.llm.ollama_provider import OllamaProvider
+
+            s = get_settings()
+            provider = OllamaProvider(
+                model=config.model,
+                base_url=s.ollama_base_url,
+                max_tokens=config.max_tokens,
+                num_ctx=s.ollama_num_ctx,
+                timeout=s.llm_timeout_seconds,
+            )
         else:  # pragma: no cover - guarded by Literal validation
             raise LLMConfigurationError(f"Unknown LLM provider '{config.provider}'.")
         _cache[config] = provider
@@ -104,4 +133,17 @@ def build_provider(config: LLMRuntimeConfig | None = None) -> LLMProvider:
 def config_as_dict() -> dict[str, Any]:
     data = asdict(current_config())
     data["anthropic_credentials_available"] = anthropic_credentials_available()
+    data["default_models"] = {p: default_model(p) for p in PROVIDERS}
     return data
+
+
+def ollama_status() -> dict[str, Any]:
+    """Whether the configured Ollama server answers, and which models it has."""
+    from app.llm.ollama_provider import OllamaProvider
+
+    s = get_settings()
+    probe = OllamaProvider(model=s.ollama_model, base_url=s.ollama_base_url, timeout=5.0)
+    try:
+        return {"base_url": s.ollama_base_url, "reachable": True, "models": probe.installed_models()}
+    except LLMConfigurationError:
+        return {"base_url": s.ollama_base_url, "reachable": False, "models": []}

@@ -364,7 +364,7 @@ class UsageCallOut(BaseModel):
 class LLMSettingsUpdate(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    provider: Literal["mock", "anthropic"] | None = None
+    provider: Literal["mock", "anthropic", "ollama"] | None = None
     model: str | None = Field(default=None, pattern=r"^[A-Za-z0-9._:\-\[\]/]+$", max_length=100)
     effort: Literal["low", "medium", "high", "xhigh", "max"] | None = None
     max_tokens: int | None = Field(default=None, ge=256, le=128000)

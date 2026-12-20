@@ -6,7 +6,6 @@ defaults. Credentials are never accepted here: they stay in the environment.
 
 from __future__ import annotations
 
-from dataclasses import replace
 from typing import Any
 
 from fastapi import APIRouter
@@ -25,8 +24,9 @@ def get_llm_settings() -> dict[str, Any]:
 @router.put("/llm", summary="Change provider, model, effort or limits at runtime")
 def update_llm_settings(body: LLMSettingsUpdate) -> dict[str, Any]:
     changes = body.model_dump(exclude_none=True)
-    candidate = replace(factory.current_config(), **changes)
-    factory.build_provider(candidate)  # fail now (e.g. missing credentials) rather than on the next call
+    candidate = factory.candidate_config(**changes)
+    # Fail now (missing credentials, Ollama down, model not pulled) rather than on the next call.
+    factory.build_provider(candidate).verify()
     factory.update_config(**changes)
     return _describe()
 
@@ -38,5 +38,6 @@ def reset_llm_settings() -> dict[str, Any]:
 
 
 def _describe() -> dict[str, Any]:
-    return {**factory.config_as_dict(), "providers": ["mock", "anthropic"],
-            "overridden": factory.current_config() != factory.default_config()}
+    return {**factory.config_as_dict(), "providers": list(factory.PROVIDERS),
+            "overridden": factory.current_config() != factory.default_config(),
+            "ollama": factory.ollama_status()}

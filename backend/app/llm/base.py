@@ -53,6 +53,8 @@ class LLMResponse(BaseModel):
 class LLMProvider(ABC):
     name: str
     model: str
+    # Local providers run on this machine: the gateway records no cost for them.
+    local: bool = False
 
     @abstractmethod
     def complete(self, request: LLMRequest) -> LLMResponse:
@@ -60,3 +62,7 @@ class LLMProvider(ABC):
 
     def describe(self) -> dict[str, Any]:
         return {"provider": self.name, "model": self.model}
+
+    def verify(self) -> None:
+        """Cheap readiness check before the provider is selected. Raise
+        ``LLMConfigurationError`` if it cannot serve requests."""

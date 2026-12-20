@@ -152,7 +152,7 @@ class LLMGateway:
         in_tok = response.input_tokens if response else 0
         out_tok = response.output_tokens if response else 0
         cost = 0.0
-        if response and provider.name != "mock":
+        if response and not provider.local:
             cost = (in_tok * settings.llm_input_cost_per_mtok
                     + out_tok * settings.llm_output_cost_per_mtok) / 1_000_000
         row = LLMUsage(

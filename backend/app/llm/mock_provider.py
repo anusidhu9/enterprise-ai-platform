@@ -24,6 +24,7 @@ from app.llm.base import LLMProvider, LLMRequest, LLMResponse
 
 class MockProvider(LLMProvider):
     name = "mock"
+    local = True
 
     def __init__(self, model: str = "mock-local-nlp-1") -> None:
         self.model = model

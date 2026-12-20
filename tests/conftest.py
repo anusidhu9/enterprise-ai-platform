@@ -1,7 +1,8 @@
 """Shared pytest fixtures.
 
 Every test gets an isolated SQLite database in a temp directory and the LLM
-provider is forced to ``mock`` so the suite never needs network or credentials.
+provider is forced to ``mock`` so the suite never needs network, credentials or
+a local model server.
 """
 
 from __future__ import annotations
@@ -21,6 +22,8 @@ def _isolated_env(tmp_path, monkeypatch):
     monkeypatch.setenv("UPLOAD_DIR", str(tmp_path / "uploads"))
     monkeypatch.setenv("API_AUTH_KEY", "")
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    # Port 9 (discard) refuses at once: no test talks to a real Ollama server.
+    monkeypatch.setenv("OLLAMA_BASE_URL", "http://127.0.0.1:9")
 
     from app.core.config import get_settings
     from app.db.database import configure_database

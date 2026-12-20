@@ -7,8 +7,8 @@ information extraction, document intelligence, workflow automation and data anal
 versioned prompt library and usage analytics behind every call.
 
 It runs **fully offline by default**. A built-in mock provider produces real outputs from the
-input with local NLP, so every feature works without an API key. Switch to **Claude** with one
-setting.
+input with local NLP, so every feature works without an API key. Switch to a **free local model**
+through [Ollama](https://ollama.com), or to **Claude**, with one setting.
 
 ![Home dashboard](docs/screenshots/01_home.png)
 
@@ -48,6 +48,26 @@ Open http://localhost:8501. Interactive API docs are at http://localhost:8000/do
 To try things quickly, upload `sample_data/meeting_notes.txt` on the Documents page and click
 **Load sample sales data** on the Data Analysis page.
 
+### Using a local model (Ollama)
+
+Real AI answers, free and offline: the model runs on your machine and no API key is needed.
+
+```bash
+ollama pull qwen2.5:3b            # any chat model works; larger ones give better answers
+```
+
+Then set `LLM_PROVIDER=ollama` in `.env` (or pick **Local model (Ollama)** on the Settings page):
+
+```ini
+LLM_PROVIDER=ollama
+OLLAMA_MODEL=qwen2.5:3b
+OLLAMA_BASE_URL=http://localhost:11434
+```
+
+Structured features (extraction, document analysis, insights) use Ollama's JSON-schema output.
+Small models are slower and less precise than Claude: expect 5–100 seconds per call on a laptop.
+Local calls are recorded in usage analytics at zero cost.
+
 ### Using Claude
 
 Set these in `.env` and restart the backend:
@@ -68,8 +88,9 @@ All settings come from environment variables or `.env` (see `.env.example` for e
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `LLM_PROVIDER` | `mock` | `mock` (offline) or `anthropic` |
-| `LLM_MODEL` / `LLM_EFFORT` / `LLM_MAX_TOKENS` | `claude-opus-5-5` / `medium` / `16000` | Model request settings |
+| `LLM_PROVIDER` | `mock` | `mock` (offline demo), `ollama` (local model) or `anthropic` (Claude) |
+| `LLM_MODEL` / `LLM_EFFORT` / `LLM_MAX_TOKENS` | `claude-opus-5-5` / `medium` / `16000` | Claude model and request settings (`LLM_MAX_TOKENS` applies to Ollama too) |
+| `OLLAMA_MODEL` / `OLLAMA_BASE_URL` / `OLLAMA_NUM_CTX` | `qwen2.5:3b` / `http://localhost:11434` / `16384` | Local model, server address and context window |
 | `DATABASE_URL` | `sqlite:///./data/enterprise_ai.db` | SQLite database (relative to the project root) |
 | `UPLOAD_DIR` / `MAX_UPLOAD_MB` | `./data/uploads` / `20` | Stored datasets and the upload limit |
 | `API_AUTH_KEY` | empty | When set, every API request must send `X-API-Key`; the frontend sends it too |
@@ -89,6 +110,7 @@ flowchart LR
     GW --> PL["Prompt library<br/>versioned templates"]
     GW --> P{"Provider"}
     P --> MOCK["Mock<br/>local NLP, offline"]
+    P --> OLLAMA["Ollama<br/>local model"]
     P --> CLAUDE["Claude<br/>Anthropic API"]
     GW --> DB[("SQLite<br/>usage, results, runs")]
     SVC --> DB
@@ -173,7 +195,7 @@ Step types: `summarize`, `rewrite`, `generate`, `extract_entities`, `extract_fie
 backend/app/
   api/routes/     HTTP routes, one module per feature
   services/       business logic used by the routes
-  llm/            gateway, provider contracts, mock and Anthropic providers
+  llm/            gateway, provider contracts, mock, Ollama and Anthropic providers
   prompts/        prompt template models, registry and built-in library
   workflows/      workflow definitions, step types and execution engine
   analysis/       dataset loading, profiling and statistics
