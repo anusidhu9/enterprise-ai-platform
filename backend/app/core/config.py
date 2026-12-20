@@ -38,7 +38,7 @@ class Settings(BaseSettings):
     max_upload_mb: int = Field(default=20, ge=1, le=200)
 
     # --- LLM ---
-    llm_provider: ProviderName = "mock"
+    llm_provider: ProviderName = "ollama"
     llm_model: str = "claude-opus-5-5"
     llm_max_tokens: int = Field(default=16000, ge=256, le=128000)
     llm_effort: Effort = "medium"

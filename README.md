@@ -6,9 +6,10 @@ An LLM-powered workspace for business teams: a conversational assistant, content
 information extraction, document intelligence, workflow automation and data analysis, with a
 versioned prompt library and usage analytics behind every call.
 
-It runs **fully offline by default**. A built-in mock provider produces real outputs from the
-input with local NLP, so every feature works without an API key. Switch to a **free local model**
-through [Ollama](https://ollama.com), or to **Claude**, with one setting.
+By default it runs on a **free local model** through [Ollama](https://ollama.com): no API key,
+nothing leaves your machine. Switch to **Claude** with one setting, or to the built-in **offline
+demo** provider, which needs no model at all and produces real outputs from the input with local
+NLP.
 
 ![Home dashboard](docs/screenshots/01_home.png)
 
@@ -27,7 +28,12 @@ through [Ollama](https://ollama.com), or to **Claude**, with one setting.
 
 ## Quick start
 
-Requires **Python 3.11+**.
+Requires **Python 3.11+** and [Ollama](https://ollama.com) with a model pulled (or use the
+offline demo, below):
+
+```bash
+ollama pull qwen2.5:3b
+```
 
 ```bash
 python -m venv .venv
@@ -48,15 +54,11 @@ Open http://localhost:8501. Interactive API docs are at http://localhost:8000/do
 To try things quickly, upload `sample_data/meeting_notes.txt` on the Documents page and click
 **Load sample sales data** on the Data Analysis page.
 
-### Using a local model (Ollama)
+### Local model (Ollama, the default)
 
-Real AI answers, free and offline: the model runs on your machine and no API key is needed.
-
-```bash
-ollama pull qwen2.5:3b            # any chat model works; larger ones give better answers
-```
-
-Then set `LLM_PROVIDER=ollama` in `.env` (or pick **Local model (Ollama)** on the Settings page):
+Real AI answers, free and private: the model runs on your machine and no API key is needed.
+Ollama must be running, with the model pulled. Any chat model works; larger ones give better
+answers. Choose it in `.env`:
 
 ```ini
 LLM_PROVIDER=ollama
@@ -67,6 +69,12 @@ OLLAMA_BASE_URL=http://localhost:11434
 Structured features (extraction, document analysis, insights) use Ollama's JSON-schema output.
 Small models are slower and less precise than Claude: expect 5–100 seconds per call on a laptop.
 Local calls are recorded in usage analytics at zero cost.
+
+### Offline demo (no model)
+
+Without Ollama, set `LLM_PROVIDER=mock` in `.env` (or pick **Offline demo** on the Settings page).
+Every feature still works, with outputs computed from the input by local NLP instead of a model.
+The test suite always uses this provider.
 
 ### Using Claude
 
@@ -88,7 +96,7 @@ All settings come from environment variables or `.env` (see `.env.example` for e
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `LLM_PROVIDER` | `mock` | `mock` (offline demo), `ollama` (local model) or `anthropic` (Claude) |
+| `LLM_PROVIDER` | `ollama` | `ollama` (local model), `mock` (offline demo) or `anthropic` (Claude) |
 | `LLM_MODEL` / `LLM_EFFORT` / `LLM_MAX_TOKENS` | `claude-opus-5-5` / `medium` / `16000` | Claude model and request settings (`LLM_MAX_TOKENS` applies to Ollama too) |
 | `OLLAMA_MODEL` / `OLLAMA_BASE_URL` / `OLLAMA_NUM_CTX` | `qwen2.5:3b` / `http://localhost:11434` / `16384` | Local model, server address and context window |
 | `DATABASE_URL` | `sqlite:///./data/enterprise_ai.db` | SQLite database (relative to the project root) |

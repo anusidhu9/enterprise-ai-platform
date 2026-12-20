@@ -1,10 +1,12 @@
 from app.core.config import PROJECT_ROOT, Settings
 
 
-def test_defaults_run_in_mock_mode_without_credentials(monkeypatch):
-    monkeypatch.delenv("LLM_PROVIDER", raising=False)
+def test_defaults_use_a_local_ollama_model_without_credentials(monkeypatch):
+    for name in ("LLM_PROVIDER", "OLLAMA_MODEL", "OLLAMA_BASE_URL"):
+        monkeypatch.delenv(name, raising=False)
     settings = Settings(_env_file=None)
-    assert settings.llm_provider == "mock"
+    assert settings.llm_provider == "ollama"
+    assert (settings.ollama_model, settings.ollama_base_url) == ("qwen2.5:3b", "http://localhost:11434")
     assert settings.anthropic_api_key is None
 
 
