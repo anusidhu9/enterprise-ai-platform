@@ -37,7 +37,16 @@ def _normalise(node: Any, defs: dict[str, Any]) -> Any:
         if "$ref" in node:
             ref_name = node["$ref"].split("/")[-1]
             return _normalise(copy.deepcopy(defs[ref_name]), defs)
-        out = {k: _normalise(v, defs) for k, v in node.items() if k not in _DROP_KEYS}
+        out = {}
+        for key, value in node.items():
+            if key in _DROP_KEYS:
+                continue
+            if key == "properties" and isinstance(value, dict):
+                # Keys here are field names, not schema keywords: a field called
+                # "title" or "description" must survive.
+                out[key] = {name: _normalise(sub, defs) for name, sub in value.items()}
+            else:
+                out[key] = _normalise(value, defs)
         if out.get("type") == "object" and "properties" in out:
             out["required"] = list(out["properties"])
             out["additionalProperties"] = False

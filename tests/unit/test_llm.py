@@ -44,11 +44,41 @@ def _walk(node):
 # ------------------------------------------------------------ schema ---
 def test_strict_schema_is_inlined_and_closed():
     schema = strict_schema(DocumentAnalysis)
+    assert "title" in schema["properties"]  # a field named "title" is kept...
     for node in _walk(schema):
-        assert "$ref" not in node and "title" not in node
+        assert "$ref" not in node
+        if "type" in node:  # ...but no schema node carries a "title" keyword
+            assert "title" not in node
         if node.get("type") == "object" and "properties" in node:
             assert node["additionalProperties"] is False
             assert set(node["required"]) == set(node["properties"])
+
+
+def _schema_fields(model: type[BaseModel]) -> None:
+    """Every model field must appear in the strict schema, recursively."""
+    import inspect
+    import typing
+
+    schema = strict_schema(model)
+    assert schema["required"] == list(model.model_fields) == list(schema["properties"])
+    for field in model.model_fields.values():
+        for arg in [field.annotation, *typing.get_args(field.annotation)]:
+            if inspect.isclass(arg) and issubclass(arg, BaseModel):
+                _schema_fields(arg)
+
+
+def test_strict_schema_keeps_fields_named_like_keywords():
+    import inspect
+
+    import app.schemas.ai_outputs as outputs
+
+    models = [c for _, c in inspect.getmembers(outputs, inspect.isclass)
+              if issubclass(c, BaseModel) and c.__module__ == outputs.__name__]
+    assert len(models) > 5
+    for model in models:
+        _schema_fields(model)
+    dated = strict_schema(outputs.DatedEvent)
+    assert set(dated["properties"]) == {"date", "description"} and "title" not in dated
 
 
 # -------------------------------------------------------------- mock ---
